@@ -1,5 +1,5 @@
 # NFL Props Slate: 2026 Week 13
-Generated Sun Dec 06 2026 12:40 AM. Player stats through 2026 week 13. 1043 lines scored, 391 clear the 3% edge bar.
+Generated Sun Dec 06 2026 10:14 PM. Player stats through 2026 week 13. 1043 lines scored, 175 clear the 3% edge bar.
 
 Columns: proj = model projection. p_model = model chance the pick hits. p_fair = market's no-vig chance. edge = p_model minus p_fair. EV = expected profit per $1 at the listed odds. rank = row in the CSV, use it with the parlay command.
 
@@ -7,15 +7,15 @@ Columns: proj = model projection. p_model = model chance the pick hits. p_fair =
 Market line next to a simple model estimate. Game lines are the sharpest markets in sports: treat the model columns as context, not edges. Win % is the no-vig market chance the home team wins.
 | Game | Spread (home) | Total | ML (away / home) | Home win % | Model total | Model spread | Model home win % |
 |---|---|---|---|---|---|---|---|
-| LAC @ TB | -6 | 41.5 | +243 / -298 | 72% | 44.0 | -8 | 72% |
-| DET @ ATL | +6.5 | 53.5 | -326 / +260 | 27% | 49.2 | +3.5 | 40% |
 | SF @ NYG | +7.5 | 46.5 | -375 / +300 | 24% | 48.3 | +1.8 | 45% |
+| CIN @ CLE | +7 | 40.5 | -350 / +280 | 25% | 44.5 | +3.2 | 41% |
 | JAX @ CHI | -3 | 43.5 | +140 / -166 | 60% | 47.5 | +0.5 | 48% |
 | GB @ NO | +6 | 43.5 | -275 / +225 | 30% | 44.8 | -0.6 | 52% |
+| LAC @ TB | -6 | 41.5 | +243 / -298 | 72% | 44.0 | -8 | 72% |
+| DET @ ATL | +6.5 | 53.5 | -326 / +260 | 27% | 49.2 | +3.5 | 40% |
 | WAS @ TEN | +3.5 | 42.5 | -198 / +166 | 36% | 47.7 | +1.7 | 45% |
-| CIN @ CLE | +7 | 40.5 | -350 / +280 | 25% | 44.5 | +3.2 | 41% |
-| MIA @ DEN | -16.5 | 36.5 | +1000 / -1600 | 91% | 41.8 | -7.5 | 71% |
 | PHI @ ARI | +3.5 | 38.0 | -210 / +170 | 35% | 45.1 | +0.2 | 50% |
+| MIA @ DEN | -16.5 | 36.5 | +1000 / -1600 | 91% | 41.8 | -7.5 | 71% |
 | CAR @ MIN | -7 | 44.5 | +270 / -329 | 74% | 44.1 | -4.2 | 62% |
 | BUF @ NE | +8.5 | 44.0 | -480 / +375 | 20% | 47.8 | +2.1 | 44% |
 | HOU @ PIT | +2 | 36.5 | -130 / +110 | 46% | 44.4 | -2.4 | 57% |
@@ -23,147 +23,701 @@ Market line next to a simple model estimate. Game lines are the sharpest markets
 ## Game environment
 | Game | Total | Implied (away / home) | Roof | Wind |
 |---|---|---|---|---|
-| DET @ ATL (2026-12-06) | 53.5 | 30.0 / 23.5 |  |  |
-| JAX @ CHI (2026-12-06) | 43.5 | 20.2 / 23.2 | outdoors |  |
-| CIN @ CLE (2026-12-06) | 40.5 | 23.8 / 16.8 | outdoors |  |
-| GB @ NO (2026-12-06) | 43.5 | 24.5 / 19.0 | dome |  |
-| SF @ NYG (2026-12-06) | 46.5 | 27.0 / 19.5 | outdoors |  |
-| LAC @ TB (2026-12-06) | 41.5 | 17.8 / 23.8 | outdoors |  |
-| WAS @ TEN (2026-12-06) | 42.5 | 23.0 / 19.5 | outdoors |  |
-| PHI @ ARI (2026-12-06) | 37.5 | 20.5 / 17.0 |  |  |
-| MIA @ DEN (2026-12-06) | 36.5 | 10.0 / 26.5 | outdoors |  |
-| CAR @ MIN (2026-12-06) | 44.5 | 18.8 / 25.8 | dome |  |
+| PHI @ ARI (2026-12-06) | 38.5 | 21.0 / 17.5 |  |  |
+| MIA @ DEN (2026-12-06) | 37.5 | 10.5 / 27.0 | outdoors |  |
+| CAR @ MIN (2026-12-06) | 44.5 | 19.0 / 25.5 | dome |  |
 | BUF @ NE (2026-12-06) | 44.5 | 26.5 / 18.0 | outdoors |  |
-| HOU @ PIT (2026-12-06) | 36.5 | 19.0 / 17.5 | outdoors |  |
+| HOU @ PIT (2026-12-06) | 36.5 | 19.5 / 17.0 | outdoors |  |
 | DAL @ SEA (2026-12-07) | 51.5 | 22.2 / 29.2 | outdoors |  |
 
 ## Top plays (no flags)
 | rank | Player | Market | Pick | Odds (book) | proj | last 5 | hit | p_model | p_fair | edge | EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 85 | Sam Roush (TE, CHI vs JAX) | receptions | under 2.5 | -102 (fanduel) | 1.5 | 5, 1, 2, 0, 0 | 1/5 | 59% | 49% | 10% | +0.16 |
-| 94 | Nate Boerkircher (TE, JAX vs CHI) | receptions | under 1.5 | +135 (draftkings) | 1.1 | 1, 1, 2, 1, 2 | 2/5 | 49% | 41% | 9% | +0.16 |
-| 104 | Sean Tucker (RB, TB vs LAC) | rush_yds | under 17.5 | -107 (draftkings) | 11.0 | 0, 0, 0, 52, 18 | 2/5 | 59% | 49% | 10% | +0.15 |
-| 106 | Sam Roush (TE, CHI vs JAX) | rec_yds | under 19.5 | -108 (draftkings) | 12.7 | 31, 19, 23, 0, 0 | 2/5 | 59% | 49% | 10% | +0.14 |
-| 113 | Sam Roush (TE, CHI vs JAX) | rec_yds | under 20.5 | -113 (fanduel) | 12.7 | 31, 19, 23, 0, 0 | 2/5 | 60% | 50% | 10% | +0.14 |
-| 123 | Stefon Diggs (WR, WAS vs TEN) | receptions | over 4.5 | +110 (betmgm) | 5.9 | 7, 4, 6, 3, 3 | 2/5 | 54% | 47% | 7% | +0.13 |
-| 126 | Jayden Daniels (QB, WAS vs TEN) | pass_yds | over 187.5 | -113 (fanduel) | 250.1 | 160, 289, 249, 274, 217 | 4/5 | 60% | 50% | 10% | +0.12 |
-| 132 | Jayden Daniels (QB, WAS vs TEN) | pass_yds | over 189.5 | -113 (draftkings) | 250.1 | 160, 289, 249, 274, 217 | 4/5 | 59% | 50% | 9% | +0.12 |
-| 133 | Jayden Daniels (QB, WAS vs TEN) | pass_yds | over 192.5 | -105 (betmgm) | 250.1 | 160, 289, 249, 274, 217 | 4/5 | 57% | 48% | 9% | +0.12 |
-| 139 | D'Andre Swift (RB, CHI vs JAX) | receptions | over 2.5 | +114 (draftkings) | 3.6 | 7, 2, 0, 2, 4 | 2/5 | 52% | 45% | 7% | +0.12 |
-| 147 | Chris Bell (WR, MIA vs DEN) | rec_yds | under 18.5 | -111 (betmgm) | 13.6 | 24, 8, 0, 31, 25 | 3/5 | 59% | 50% | 9% | +0.12 |
-| 158 | Khalil Shakir (WR, BUF vs NE) | rec_yds | over 37.5 | -114 (draftkings) | 61.8 | 33, 101, 26, 58, 64 | 3/5 | 59% | 50% | 9% | +0.11 |
-| 159 | Tyler Allgeier (RB, ARI vs PHI) | rush_yds | under 62.5 | -109 (draftkings) | 46.8 | 83, 23, 14, 46, 147 | 2/5 | 58% | 49% | 8% | +0.11 |
-| 163 | Jonah Coleman (RB, DEN vs MIA) | rush_yds | under 78.5 | -115 (draftkings) | 57.9 | 26, 111, 57, 41, 54 | 1/5 | 59% | 51% | 9% | +0.11 |
-| 166 | Bucky Irving (RB, TB vs LAC) | receptions | under 2.5 | +128 (fanduel) | 2.1 | 2, 3, 4, 0, 1 | 2/5 | 48% | 42% | 6% | +0.10 |
-| 168 | Jonah Coleman (RB, DEN vs MIA) | rush_yds | under 79.5 | -115 (betmgm) | 57.9 | 26, 111, 57, 41, 54 | 1/5 | 59% | 50% | 9% | +0.10 |
-| 170 | Josh Allen (QB, BUF vs NE) | rush_yds | under 25.5 | -108 (draftkings) | 21.9 | 43, 0, 5, 15, 30 | 2/5 | 57% | 50% | 8% | +0.10 |
-| 172 | Jonah Coleman (RB, DEN vs MIA) | rush_yds | under 76.5 | -113 (fanduel) | 57.9 | 26, 111, 57, 41, 54 | 1/5 | 58% | 50% | 8% | +0.10 |
-| 173 | Tyler Allgeier (RB, ARI vs PHI) | rush_yds | under 63.5 | -113 (fanduel) | 46.8 | 83, 23, 14, 46, 147 | 2/5 | 58% | 50% | 8% | +0.10 |
-| 176 | Tyler Allgeier (RB, ARI vs PHI) | rush_yds | under 65.5 | -115 (betmgm) | 46.8 | 83, 23, 14, 46, 147 | 2/5 | 59% | 50% | 9% | +0.10 |
-| 178 | Mack Hollins (WR, NE vs BUF) | rec_yds | over 25.5 | -113 (fanduel) | 40.9 | 32, 48, 36, 53, 87 | 5/5 | 58% | 50% | 8% | +0.10 |
-| 181 | Chris Bell (WR, MIA vs DEN) | rec_yds | under 17.5 | -113 (fanduel) | 13.6 | 24, 8, 0, 31, 25 | 3/5 | 58% | 50% | 8% | +0.10 |
-| 192 | Darnell Washington (TE, PIT vs HOU) | receptions | over 1.5 | +121 (draftkings) | 2.0 | 3, 1, 3, 1, 4 | 3/5 | 50% | 45% | 5% | +0.10 |
-| 193 | David Montgomery (RB, HOU vs PIT) | rush_yds | under 40.5 | +100 (betmgm) | 33.5 | 35, 107, 11, 24, 33 | 1/5 | 55% | 46% | 8% | +0.10 |
-| 194 | Pat Bryant (WR, DEN vs MIA) | rec_yds | over 24.5 | -113 (draftkings) | 38.5 | 42, 32, 56, 47, 44 | 5/5 | 58% | 50% | 8% | +0.10 |
+| 66 | Chris Bell (WR, MIA vs DEN) | rec_yds | under 18.5 | -111 (betmgm) | 13.6 | 24, 8, 0, 31, 25 | 3/5 | 59% | 50% | 9% | +0.12 |
+| 72 | Khalil Shakir (WR, BUF vs NE) | rec_yds | over 37.5 | -114 (draftkings) | 61.5 | 33, 101, 26, 58, 64 | 3/5 | 59% | 50% | 9% | +0.11 |
+| 73 | Tyler Allgeier (RB, ARI vs PHI) | rush_yds | under 62.5 | -109 (draftkings) | 47.2 | 83, 23, 14, 46, 147 | 2/5 | 58% | 49% | 8% | +0.11 |
+| 75 | Jonah Coleman (RB, DEN vs MIA) | rush_yds | under 78.5 | -115 (draftkings) | 58.4 | 26, 111, 57, 41, 54 | 1/5 | 59% | 51% | 8% | +0.11 |
+| 76 | Josh Allen (QB, BUF vs NE) | rush_yds | under 25.5 | -108 (draftkings) | 21.9 | 43, 0, 5, 15, 30 | 2/5 | 57% | 50% | 8% | +0.10 |
+| 77 | Jonah Coleman (RB, DEN vs MIA) | rush_yds | under 79.5 | -115 (betmgm) | 58.4 | 26, 111, 57, 41, 54 | 1/5 | 59% | 50% | 9% | +0.10 |
+| 81 | Tyler Allgeier (RB, ARI vs PHI) | rush_yds | under 63.5 | -113 (fanduel) | 47.2 | 83, 23, 14, 46, 147 | 2/5 | 58% | 50% | 8% | +0.10 |
+| 82 | Mack Hollins (WR, NE vs BUF) | rec_yds | over 25.5 | -113 (fanduel) | 40.8 | 32, 48, 36, 53, 87 | 5/5 | 58% | 50% | 8% | +0.10 |
+| 83 | Jonah Coleman (RB, DEN vs MIA) | rush_yds | under 76.5 | -113 (fanduel) | 58.4 | 26, 111, 57, 41, 54 | 1/5 | 58% | 50% | 8% | +0.10 |
+| 88 | Chris Bell (WR, MIA vs DEN) | rec_yds | under 17.5 | -113 (fanduel) | 13.6 | 24, 8, 0, 31, 25 | 3/5 | 58% | 50% | 8% | +0.10 |
+| 89 | Tyler Allgeier (RB, ARI vs PHI) | rush_yds | under 65.5 | -115 (betmgm) | 47.2 | 83, 23, 14, 46, 147 | 2/5 | 59% | 50% | 9% | +0.10 |
+| 91 | Darnell Washington (TE, PIT vs HOU) | receptions | over 1.5 | +121 (draftkings) | 2.0 | 3, 1, 3, 1, 4 | 3/5 | 50% | 45% | 5% | +0.10 |
+| 92 | Pat Bryant (WR, DEN vs MIA) | rec_yds | over 24.5 | -113 (draftkings) | 38.6 | 42, 32, 56, 47, 44 | 5/5 | 58% | 50% | 8% | +0.10 |
+| 94 | Rhamondre Stevenson (RB, NE vs BUF) | rush_yds | under 55.5 | -110 (draftkings) | 43.7 | 109, 4, 32, 82, 22 | 2/5 | 57% | 50% | 8% | +0.09 |
+| 95 | David Montgomery (RB, HOU vs PIT) | rush_yds | under 40.5 | +100 (betmgm) | 33.7 | 35, 107, 11, 24, 33 | 1/5 | 55% | 46% | 8% | +0.09 |
+| 104 | Khalil Shakir (WR, BUF vs NE) | rec_yds | over 39.5 | -113 (fanduel) | 61.5 | 33, 101, 26, 58, 64 | 3/5 | 58% | 50% | 8% | +0.09 |
+| 105 | David Montgomery (RB, HOU vs PIT) | rush_yds | under 41.5 | -111 (draftkings) | 33.7 | 35, 107, 11, 24, 33 | 1/5 | 57% | 50% | 8% | +0.09 |
+| 109 | David Montgomery (RB, HOU vs PIT) | rush_yds | under 42.5 | -114 (fanduel) | 33.7 | 35, 107, 11, 24, 33 | 1/5 | 58% | 50% | 8% | +0.08 |
+| 110 | Mack Hollins (WR, NE vs BUF) | rec_yds | over 27.5 | -108 (draftkings) | 40.8 | 32, 48, 36, 53, 87 | 5/5 | 56% | 49% | 7% | +0.08 |
+| 113 | Rhamondre Stevenson (RB, NE vs BUF) | rush_yds | under 53.5 | -113 (fanduel) | 43.7 | 109, 4, 32, 82, 22 | 2/5 | 57% | 50% | 7% | +0.08 |
+| 114 | Josh Allen (QB, BUF vs NE) | rush_yds | under 26.5 | -118 (betmgm) | 21.9 | 43, 0, 5, 15, 30 | 2/5 | 58% | 51% | 8% | +0.08 |
+| 116 | Pat Bryant (WR, DEN vs MIA) | rec_yds | over 25.5 | -113 (fanduel) | 38.6 | 42, 32, 56, 47, 44 | 5/5 | 57% | 50% | 7% | +0.08 |
+| 118 | Hunter Henry (TE, NE vs BUF) | rec_yds | over 25.5 | -115 (betmgm) | 39.6 | 38, 22, 35, 30, 71 | 4/5 | 58% | 50% | 8% | +0.08 |
+| 136 | C.J. Stroud (QB, HOU vs PIT) | pass_yds | over 214.5 | -113 (draftkings) | 266.8 | 346, 194, 211, 384, 153 | 2/5 | 56% | 50% | 6% | +0.07 |
+| 137 | Hunter Henry (TE, NE vs BUF) | receptions | over 2.5 | -128 (draftkings) | 3.8 | 5, 2, 3, 3, 7 | 4/5 | 60% | 54% | 5% | +0.06 |
 
 ## Edges with flags (verify before betting)
 | rank | Player | Market | Pick | Odds (book) | proj | last 5 | hit | p_model | p_fair | edge | EV | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 30 | RJ Harvey (RB, DEN vs MIA) | anytime_td | over 0.5 | +360 (fanduel) | 0.5 | 1, 1, 0, 0, 0 | 2/5 | 28% | 22% | 6% | +0.29 | Questionable (Knee) |
-| 39 | Roman Wilson (WR, PIT vs HOU) | rec_yds | over 4.5 | -102 (fanduel) | 35.6 | 37, 43, 0, 74, 60 | 4/5 | 63% | 47% | 16% | +0.25 | role change (18 last season -> 38 this season); line far from history: new role?; fringe player line; huge gap vs market: check news/role; target share down (17% -> 8% last 3) |
-| 51 | Roman Wilson (WR, PIT vs HOU) | rec_yds | over 3.5 | -113 (draftkings) | 35.6 | 37, 43, 0, 74, 60 | 4/5 | 65% | 50% | 15% | +0.23 | role change (18 last season -> 38 this season); line far from history: new role?; fringe player line; target share down (17% -> 8% last 3) |
-| 52 | Kedon Slovis (QB, ARI vs PHI) | pass_yds | under 176.5 | -112 (draftkings) | 94.5 | 98 | 0/1 | 65% | 50% | 15% | +0.23 | line far from history: new role?; only 1 game this season |
-| 53 | Kedon Slovis (QB, ARI vs PHI) | pass_yds | under 177.5 | -113 (fanduel) | 94.5 | 98 | 0/1 | 65% | 50% | 15% | +0.22 | line far from history: new role?; only 1 game this season |
-| 54 | Dohnte Meyers (WR, CIN vs CLE) | rec_yds | over 3.5 | -110 (draftkings) | 20.5 | 13, 2, 20, 47, 34 | 4/5 | 64% | 50% | 13% | +0.21 | line far from history: new role?; fringe player line |
-| 55 | Jonathon Brooks (RB, CAR vs MIN) | rush_yds | over 6.5 | -113 (fanduel) | 15.3 | 16, 14 | 2/2 | 64% | 50% | 14% | +0.21 | line far from history: new role?; fringe player line; only 2 games this season |
-| 56 | Kyle Juszczyk (FB, SF vs NYG) | rec_yds | over 2.5 | -112 (draftkings) | 11.9 | 13, 0, 11, 10, 28 | 4/5 | 64% | 50% | 14% | +0.21 | line far from history: new role?; fringe player line |
-| 58 | Mason Rudolph (QB, PIT vs HOU) | rush_yds | under 5.5 | -110 (betmgm) | 1.7 | 0, 9, -2, 3, 0 | 1/5 | 63% | 50% | 13% | +0.21 | role change (1 last season -> 2 this season); line far from history: new role?; fringe player line |
-| 59 | Devin Singletary (RB, NYG vs SF) | rush_yds | under 42.5 | -109 (draftkings) | 16.7 | 29, 5, 3, 31, 41 | 0/5 | 63% | 49% | 14% | +0.21 | line far from history: new role? |
-| 61 | Rachaad White (RB, WAS vs TEN) | rush_yds | over 7.5 | -113 (fanduel) | 26.4 | 12, 0, 47, 28, 55 | 4/5 | 64% | 50% | 14% | +0.20 | line far from history: new role?; fringe player line |
-| 63 | Devin Singletary (RB, NYG vs SF) | rush_yds | under 43.5 | -113 (fanduel) | 16.7 | 29, 5, 3, 31, 41 | 0/5 | 64% | 50% | 13% | +0.20 | line far from history: new role? |
-| 64 | Kedon Slovis (QB, ARI vs PHI) | pass_yds | under 178.5 | -120 (betmgm) | 94.5 | 98 | 0/1 | 66% | 51% | 14% | +0.20 | line far from history: new role?; only 1 game this season |
-| 66 | Tommy DeVito (QB, NE vs BUF) | rush_yds | under 19.5 | -113 (fanduel) | 7.5 | 12, 19, 0, 2 | 0/4 | 63% | 51% | 13% | +0.20 | line far from history: new role? |
-| 71 | Jonathon Brooks (RB, CAR vs MIN) | rush_yds | over 7.5 | -110 (betmgm) | 15.3 | 16, 14 | 2/2 | 62% | 49% | 13% | +0.18 | line far from history: new role?; fringe player line; only 2 games this season |
+| 17 | RJ Harvey (RB, DEN vs MIA) | anytime_td | over 0.5 | +360 (fanduel) | 0.5 | 1, 1, 0, 0, 0 | 2/5 | 28% | 22% | 6% | +0.30 | Questionable (Knee) |
+| 24 | Roman Wilson (WR, PIT vs HOU) | rec_yds | over 4.5 | -102 (fanduel) | 35.2 | 37, 43, 0, 74, 60 | 4/5 | 63% | 47% | 16% | +0.25 | role change (18 last season -> 38 this season); line far from history: new role?; fringe player line; huge gap vs market: check news/role; target share down (17% -> 8% last 3) |
+| 30 | Roman Wilson (WR, PIT vs HOU) | rec_yds | over 3.5 | -113 (draftkings) | 35.2 | 37, 43, 0, 74, 60 | 4/5 | 65% | 50% | 15% | +0.23 | role change (18 last season -> 38 this season); line far from history: new role?; fringe player line; target share down (17% -> 8% last 3) |
+| 32 | Kedon Slovis (QB, ARI vs PHI) | pass_yds | under 176.5 | -112 (draftkings) | 95.0 | 98 | 0/1 | 65% | 50% | 15% | +0.23 | line far from history: new role?; only 1 game this season |
+| 33 | Kedon Slovis (QB, ARI vs PHI) | pass_yds | under 177.5 | -113 (fanduel) | 95.0 | 98 | 0/1 | 65% | 50% | 15% | +0.22 | line far from history: new role?; only 1 game this season |
+| 35 | Jonathon Brooks (RB, CAR vs MIN) | rush_yds | over 6.5 | -113 (fanduel) | 15.4 | 16, 14 | 2/2 | 64% | 50% | 14% | +0.21 | line far from history: new role?; fringe player line; only 2 games this season |
+| 36 | Mason Rudolph (QB, PIT vs HOU) | rush_yds | under 5.5 | -110 (betmgm) | 1.7 | 0, 9, -2, 3, 0 | 1/5 | 63% | 50% | 13% | +0.21 | role change (1 last season -> 2 this season); line far from history: new role?; fringe player line |
+| 37 | Kedon Slovis (QB, ARI vs PHI) | pass_yds | under 178.5 | -120 (betmgm) | 95.0 | 98 | 0/1 | 66% | 51% | 14% | +0.20 | line far from history: new role?; only 1 game this season |
+| 39 | Tommy DeVito (QB, NE vs BUF) | rush_yds | under 19.5 | -113 (fanduel) | 7.4 | 12, 19, 0, 2 | 0/4 | 63% | 51% | 13% | +0.20 | line far from history: new role? |
+| 43 | Jonathon Brooks (RB, CAR vs MIN) | rush_yds | over 7.5 | -110 (betmgm) | 15.4 | 16, 14 | 2/2 | 62% | 49% | 13% | +0.19 | line far from history: new role?; fringe player line; only 2 games this season |
+| 44 | Tommy DeVito (QB, NE vs BUF) | rush_yds | under 18.5 | -110 (betmgm) | 7.4 | 12, 19, 0, 2 | 1/4 | 62% | 49% | 13% | +0.18 | line far from history: new role? |
+| 46 | Simi Fehoko (WR, ARI vs PHI) | receptions | under 2.5 | -115 (betmgm) | 1.2 | 4, 1, 1, 0, 1 | 1/5 | 63% | 52% | 11% | +0.17 | role change (0 last season -> 1 this season); line far from history: new role?; target share up (1% -> 18% last 3) |
+| 48 | Simi Fehoko (WR, ARI vs PHI) | rec_yds | under 29.5 | -111 (draftkings) | 14.5 | 49, 2, 21, 0, 17 | 1/5 | 62% | 50% | 12% | +0.17 | role change (0 last season -> 9 this season); line far from history: new role?; target share up (1% -> 18% last 3) |
+| 49 | Jordan Mason (RB, MIN vs CAR) | rec_yds | under 3.5 | -107 (draftkings) | 2.3 | 7, -1, 0, 7, 0 | 2/5 | 60% | 51% | 10% | +0.17 | role change (3 last season -> 2 this season); fringe player line |
+| 51 | Kevin Coleman Jr. (WR, MIA vs DEN) | rec_yds | under 11.5 | -111 (draftkings) | 6.3 | 0, 0, 6, 0, 46 | 1/5 | 61% | 50% | 11% | +0.16 | line far from history: new role?; fringe player line |
 
 ## Longshot TD lottery (odds longer than +400, for fun money only)
 | rank | Player | Market | Pick | Odds (book) | proj | last 5 | hit | p_model | p_fair | edge | EV | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 3 | Phil Mafah (RB, DAL vs SEA) | anytime_td | over 0.5 | +1900 (fanduel) | 0.3 | 1 | 1/1 | 11% | 5% | 6% | +1.12 | only 0 games this season; huge gap vs market: check news/role |
-| 24 | Darren Waller (TE, CAR vs MIN) | anytime_td | over 0.5 | +550 (fanduel) | 0.4 | 0, 0, 0, 1, 0 | 1/5 | 20% | 16% | 4% | +0.32 |  |
-| 60 | Audric Estime (RB, NO vs GB) | anytime_td | over 0.5 | +550 (draftkings) | 0.3 | 0, 0, 1, 1, 0 | 2/5 | 19% | 15% | 4% | +0.21 |  |
-| 1 | Mitchell Tinsley (WR, CIN vs CLE) | anytime_td | over 0.5 | +3500 (fanduel) | 0.2 | 0, 0, 0, 0, 0 | 0/5 | 6% | 3% | 4% | +1.29 | huge gap vs market: check news/role |
-| 12 | Roman Wilson (WR, PIT vs HOU) | anytime_td | over 0.5 | +1200 (fanduel) | 0.2 | 0, 0, 0, 1, 1 | 2/5 | 11% | 8% | 3% | +0.46 |  |
-| 4 | Max Hurleman (WR, PIT vs HOU) | anytime_td | over 0.5 | +2200 (draftkings) | 0.2 | 0, 1 | 1/2 | 8% | 5% | 3% | +0.85 | only 2 games this season |
-| 7 | Efton Chism III (WR, NE vs BUF) | anytime_td | over 0.5 | +1900 (fanduel) | 0.2 | 0, 1, 0, 0, 0 | 1/5 | 9% | 5% | 3% | +0.73 |  |
-| 75 | MarShawn Lloyd (RB, GB vs NO) | anytime_td | over 0.5 | +700 (draftkings) | 0.2 | 0, 0, 0, 0, 0 | 0/5 | 15% | 12% | 3% | +0.18 |  |
-| 62 | Pat Freiermuth (TE, PIT vs HOU) | anytime_td | over 0.5 | +575 (betmgm) | 0.3 | 0, 0, 1, 1, 0 | 2/5 | 18% | 15% | 3% | +0.20 | Questionable (Illness) |
+| 15 | Darren Waller (TE, CAR vs MIN) | anytime_td | over 0.5 | +550 (fanduel) | 0.4 | 0, 0, 0, 1, 0 | 1/5 | 20% | 16% | 5% | +0.32 |  |
+| 2 | Max Hurleman (WR, PIT vs HOU) | anytime_td | over 0.5 | +2200 (draftkings) | 0.2 | 0, 1 | 1/2 | 8% | 5% | 3% | +0.84 | only 2 games this season |
+| 8 | Roman Wilson (WR, PIT vs HOU) | anytime_td | over 0.5 | +1200 (fanduel) | 0.2 | 0, 0, 0, 1, 1 | 2/5 | 11% | 8% | 3% | +0.45 |  |
+| 4 | Efton Chism III (WR, NE vs BUF) | anytime_td | over 0.5 | +1900 (fanduel) | 0.2 | 0, 1, 0, 0, 0 | 1/5 | 9% | 5% | 3% | +0.73 |  |
 
 ## Suggested cross-game parlays
 Built only from unflagged legs in different games, assuming independence. Fair = model's true odds; payout = what the book pays if you parlay the listed prices.
 
-1. #85 Sam Roush under 2.5 receptions; #104 Sean Tucker under 17.5 rush_yds; #123 Stefon Diggs over 4.5 receptions. Hit 19%, fair +436, pays +705, EV +0.50
-2. #85 Sam Roush under 2.5 receptions; #104 Sean Tucker under 17.5 rush_yds; #126 Jayden Daniels over 187.5 pass_yds. Hit 21%, fair +382, pays +622, EV +0.50
-3. #85 Sam Roush under 2.5 receptions; #104 Sean Tucker under 17.5 rush_yds; #133 Jayden Daniels over 192.5 pass_yds. Hit 20%, fair +400, pays +648, EV +0.49
-4. #85 Sam Roush under 2.5 receptions; #104 Sean Tucker under 17.5 rush_yds; #132 Jayden Daniels over 189.5 pass_yds. Hit 21%, fair +384, pays +622, EV +0.49
-5. #94 Nate Boerkircher under 1.5 receptions; #104 Sean Tucker under 17.5 rush_yds; #123 Stefon Diggs over 4.5 receptions. Hit 16%, fair +539, pays +855, EV +0.49
-6. #94 Nate Boerkircher under 1.5 receptions; #104 Sean Tucker under 17.5 rush_yds; #126 Jayden Daniels over 187.5 pass_yds. Hit 17%, fair +475, pays +757, EV +0.49
-7. #85 Sam Roush under 2.5 receptions; #104 Sean Tucker under 17.5 rush_yds; #147 Chris Bell under 18.5 rec_yds. Hit 20%, fair +389, pays +628, EV +0.49
-8. #94 Nate Boerkircher under 1.5 receptions; #104 Sean Tucker under 17.5 rush_yds; #133 Jayden Daniels over 192.5 pass_yds. Hit 17%, fair +497, pays +788, EV +0.49
+1. #66 Chris Bell under 18.5 rec_yds; #72 Khalil Shakir over 37.5 rec_yds; #73 Tyler Allgeier under 62.5 rush_yds. Hit 20%, fair +401, pays +584, EV +0.36
+2. #66 Chris Bell under 18.5 rec_yds; #73 Tyler Allgeier under 62.5 rush_yds; #76 Josh Allen under 25.5 rush_yds. Hit 19%, fair +416, pays +602, EV +0.36
+3. #66 Chris Bell under 18.5 rec_yds; #72 Khalil Shakir over 37.5 rec_yds; #81 Tyler Allgeier under 63.5 rush_yds. Hit 20%, fair +395, pays +573, EV +0.36
+4. #72 Khalil Shakir over 37.5 rec_yds; #73 Tyler Allgeier under 62.5 rush_yds; #75 Jonah Coleman under 78.5 rush_yds. Hit 20%, fair +396, pays +573, EV +0.36
+5. #66 Chris Bell under 18.5 rec_yds; #73 Tyler Allgeier under 62.5 rush_yds; #82 Mack Hollins over 25.5 rec_yds. Hit 20%, fair +407, pays +587, EV +0.35
+6. #66 Chris Bell under 18.5 rec_yds; #72 Khalil Shakir over 37.5 rec_yds; #89 Tyler Allgeier under 65.5 rush_yds. Hit 20%, fair +393, pays +567, EV +0.35
+7. #66 Chris Bell under 18.5 rec_yds; #76 Josh Allen under 25.5 rush_yds; #81 Tyler Allgeier under 63.5 rush_yds. Hit 20%, fair +410, pays +590, EV +0.35
+8. #66 Chris Bell under 18.5 rec_yds; #72 Khalil Shakir over 37.5 rec_yds; #91 Darnell Washington over 1.5 receptions. Hit 17%, fair +483, pays +689, EV +0.35
 
 ## Not scored
-- Washington Commanders D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Greg Desrosiers Jr. anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Greg Desrosiers Jr. rush_yds 7.5: no stats match (rookie with no games, or name mismatch)
-- Minnesota Vikings Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Justin Joly anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Philadelphia Eagles D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Cody White anytime_td 0.5: team not on this week's slate (bye or traded?)
-- Washington Commanders Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- New England Patriots D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Chicago Bears Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- New York Giants D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Buffalo Bills D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Isaiah Likely rec_yds 50.5: team not on this week's slate (bye or traded?)
+- Justin Herbert pass_yds 183.5: team not on this week's slate (bye or traded?)
+- Christian Watson receptions 4.5: team not on this week's slate (bye or traded?)
+- Carolina Panthers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- KC Concepcion rec_yds 39.5: team not on this week's slate (bye or traded?)
+- Nicholas Singleton rush_yds 5.5: team not on this week's slate (bye or traded?)
+- KC Concepcion receptions 3.5: team not on this week's slate (bye or traded?)
+- Mike Evans rec_yds 60.5: team not on this week's slate (bye or traded?)
+- Kalif Raymond receptions 2.5: team not on this week's slate (bye or traded?)
+- Brock Purdy anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Isaac TeSlaa receptions 1.5: team not on this week's slate (bye or traded?)
+- Elic Ayomanor rec_yds 28.5: team not on this week's slate (bye or traded?)
+- Thomas Fidone anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Dohnte Meyers receptions 0.5: team not on this week's slate (bye or traded?)
+- Christian McCaffrey rush_yds 59.5: team not on this week's slate (bye or traded?)
+- Jam Miller anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jayden Daniels rush_yds 34.5: team not on this week's slate (bye or traded?)
+- Travis Etienne Jr. rec_yds 10.5: team not on this week's slate (bye or traded?)
 - Los Angeles Chargers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Arizona Cardinals Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Cleveland Browns D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Atlanta Falcons D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Philadelphia Eagles Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Pittsburgh Steelers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Denver Broncos Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Greg Desrosiers Jr. rush_yds 8.5: no stats match (rookie with no games, or name mismatch)
-- Detroit Lions Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Carolina Panthers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Arizona Cardinals D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Emeka Egbuka anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Joe Burrow pass_yds 235.5: team not on this week's slate (bye or traded?)
+- Chris Blair anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Trevor Lawrence pass_yds 223.5: team not on this week's slate (bye or traded?)
+- Isaiah Likely receptions 4.5: team not on this week's slate (bye or traded?)
+- Quentin Johnston rec_yds 18.5: team not on this week's slate (bye or traded?)
+- Bijan Robinson rec_yds 30.5: team not on this week's slate (bye or traded?)
+- Baker Mayfield anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Caleb Williams pass_yds 215.5: team not on this week's slate (bye or traded?)
+- Tucker Kraft anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Spencer Rattler pass_yds 204.5: team not on this week's slate (bye or traded?)
+- Brian Thomas Jr rec_yds 19.5: team not on this week's slate (bye or traded?)
+- Tee Higgins rec_yds 51.5: team not on this week's slate (bye or traded?)
+- Ja'Marr Chase receptions 6.5: team not on this week's slate (bye or traded?)
+- Samaje Perine rec_yds 7.5: team not on this week's slate (bye or traded?)
+- Bijan Robinson rush_yds 84.5: team not on this week's slate (bye or traded?)
+- Travis Hunter receptions 1.5: team not on this week's slate (bye or traded?)
+- Bucky Irving receptions 2.5: team not on this week's slate (bye or traded?)
+- Luther Burden III rec_yds 60.5: team not on this week's slate (bye or traded?)
+- Brock Purdy rush_yds 13.5: team not on this week's slate (bye or traded?)
+- Darnell Mooney rec_yds 18.5: team not on this week's slate (bye or traded?)
+- Xavier Restrepo receptions 1.5: team not on this week's slate (bye or traded?)
+- Blake Whiteheart anytime_td 0.5: team not on this week's slate (bye or traded?)
+- David Njoku rec_yds 10.5: team not on this week's slate (bye or traded?)
+- Kyle Monangai rush_yds 32.5: team not on this week's slate (bye or traded?)
+- Jordan Watkins anytime_td 0.5: team not on this week's slate (bye or traded?)
+- David Njoku rec_yds 11.5: team not on this week's slate (bye or traded?)
+- Jalin Hyatt anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Sam LaPorta rec_yds 44.5: team not on this week's slate (bye or traded?)
+- Devin Singletary rec_yds 13.5: team not on this week's slate (bye or traded?)
+- DeAndre Carter anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Chris Godwin rec_yds 21.5: team not on this week's slate (bye or traded?)
+- Amon-Ra St. Brown rec_yds 76.5: team not on this week's slate (bye or traded?)
+- Baker Mayfield rush_yds 12.5: team not on this week's slate (bye or traded?)
+- New England Patriots Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Mike Evans rec_yds 63.5: team not on this week's slate (bye or traded?)
+- Savion Williams anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tee Higgins rec_yds 50.5: team not on this week's slate (bye or traded?)
+- Christian Watson rec_yds 72.5: team not on this week's slate (bye or traded?)
+- Jonnu Smith anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Los Angeles Chargers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Austin Ekeler receptions 1.5: team not on this week's slate (bye or traded?)
+- Tucker Kraft receptions 3.5: team not on this week's slate (bye or traded?)
+- Jameson Williams rec_yds 54.5: team not on this week's slate (bye or traded?)
+- Atlanta Falcons Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- J.J. McCarthy anytime_td 0.5: team not on this week's slate (bye or traded?)
+- D'Andre Swift rush_yds 45.5: team not on this week's slate (bye or traded?)
+- Gunnar Helm rec_yds 21.5: team not on this week's slate (bye or traded?)
+- Sam LaPorta rec_yds 42.5: team not on this week's slate (bye or traded?)
+- Roschon Johnson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Oronde Gadsden II receptions 1.5: team not on this week's slate (bye or traded?)
+- Ameer Abdullah rush_yds 27.5: team not on this week's slate (bye or traded?)
+- Ameer Abdullah rec_yds 6.5: team not on this week's slate (bye or traded?)
+- Jack Endries anytime_td 0.5: team not on this week's slate (bye or traded?)
+- George Kittle rec_yds 50.5: team not on this week's slate (bye or traded?)
+- Kaelon Black rush_yds 33.5: team not on this week's slate (bye or traded?)
+- Jameson Williams receptions 3.5: team not on this week's slate (bye or traded?)
+- Christian McCaffrey rec_yds 31.5: team not on this week's slate (bye or traded?)
+- Devin Singletary rec_yds 11.5: team not on this week's slate (bye or traded?)
+- Samaje Perine rush_yds 35.5: team not on this week's slate (bye or traded?)
+- Shedeur Sanders pass_yds 184.5: team not on this week's slate (bye or traded?)
+- Kyle Monangai rush_yds 31.5: team not on this week's slate (bye or traded?)
+- Josh Cameron rec_yds 42.5: team not on this week's slate (bye or traded?)
+- Houston Texans D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Keenan Allen rec_yds 31.5: team not on this week's slate (bye or traded?)
+- Emeka Egbuka rec_yds 41.5: team not on this week's slate (bye or traded?)
+- CJ Williams anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tahj Brooks anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Andrei Iosivas rec_yds 12.5: team not on this week's slate (bye or traded?)
+- Luther Burden III anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Denver Broncos D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Omarion Hampton rush_yds 65.5: team not on this week's slate (bye or traded?)
+- Justin Herbert pass_yds 185.5: team not on this week's slate (bye or traded?)
+- Christian McCaffrey rec_yds 34.5: team not on this week's slate (bye or traded?)
+- Khalil Herbert anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Brock Wright anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Chris Rodriguez Jr. receptions 0.5: team not on this week's slate (bye or traded?)
+- Jahmyr Gibbs receptions 4.5: team not on this week's slate (bye or traded?)
+- Colbie Young anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tee Higgins receptions 3.5: team not on this week's slate (bye or traded?)
+- Justin Herbert rush_yds 24.5: team not on this week's slate (bye or traded?)
+- Trevor Lawrence pass_yds 225.5: team not on this week's slate (bye or traded?)
+- Devaughn Vele rec_yds 24.5: team not on this week's slate (bye or traded?)
+- Ben Sinnott anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Ameer Abdullah rush_yds 26.5: team not on this week's slate (bye or traded?)
+- Rachaad White anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Kyle Juszczyk receptions 0.5: team not on this week's slate (bye or traded?)
+- Chris Manhertz anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Ameer Abdullah anytime_td 0.5: team not on this week's slate (bye or traded?)
+- David Martin-Robinson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Zaire Mitchell-Paden anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Amon-Ra St. Brown rec_yds 75.5: team not on this week's slate (bye or traded?)
+- Patrick Ricard anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jack Endries rec_yds 11.5: team not on this week's slate (bye or traded?)
+- Christian Watson rec_yds 73.5: team not on this week's slate (bye or traded?)
+- Mike Gesicki rec_yds 19.5: team not on this week's slate (bye or traded?)
+- San Francisco 49ers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Noah Fant rec_yds 5.5: team not on this week's slate (bye or traded?)
+- Alvin Kamara anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Ameer Abdullah rec_yds 7.5: team not on this week's slate (bye or traded?)
+- Christian Watson rec_yds 71.5: team not on this week's slate (bye or traded?)
+- Chris Rodriguez Jr. anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Emeka Egbuka rec_yds 43.5: team not on this week's slate (bye or traded?)
+- Tre Harris rec_yds 33.5: team not on this week's slate (bye or traded?)
+- Baker Mayfield rush_yds 11.5: team not on this week's slate (bye or traded?)
+- Bijan Robinson rush_yds 86.5: team not on this week's slate (bye or traded?)
+- Jared Goff pass_yds 256.5: team not on this week's slate (bye or traded?)
+- Spencer Rattler pass_yds 201.5: team not on this week's slate (bye or traded?)
+- Cincinnati Bengals Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Austin Hooper anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Ja'Marr Chase anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tony Pollard rec_yds 17.5: team not on this week's slate (bye or traded?)
+- Andrei Iosivas rec_yds 10.5: team not on this week's slate (bye or traded?)
+- Brian Thomas Jr rec_yds 18.5: team not on this week's slate (bye or traded?)
+- Nate Boerkircher rec_yds 20.5: team not on this week's slate (bye or traded?)
+- Quinshon Judkins receptions 1.5: team not on this week's slate (bye or traded?)
+- Calvin Ridley receptions 1.5: team not on this week's slate (bye or traded?)
+- Dylan Sampson rec_yds 20.5: team not on this week's slate (bye or traded?)
+- Tre Harris anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jordyn Tyson receptions 3.5: team not on this week's slate (bye or traded?)
+- Chris Olave receptions 5.5: team not on this week's slate (bye or traded?)
+- Malachi Fields rec_yds 45.5: team not on this week's slate (bye or traded?)
+- Malik Nabers anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Charlie Kolar receptions 1.5: team not on this week's slate (bye or traded?)
+- Travis Etienne Jr. receptions 1.5: team not on this week's slate (bye or traded?)
+- Mitchell Tinsley anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Treylon Burks rec_yds 25.5: team not on this week's slate (bye or traded?)
+- Malik Nabers rec_yds 59.5: team not on this week's slate (bye or traded?)
+- Jahmyr Gibbs anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Ladd McConkey rec_yds 43.5: team not on this week's slate (bye or traded?)
+- Jacory Croskey-Merritt receptions 1.5: team not on this week's slate (bye or traded?)
+- Keaton Mitchell receptions 1.5: team not on this week's slate (bye or traded?)
+- Stephen Carlson rec_yds 7.5: team not on this week's slate (bye or traded?)
+- Kalif Raymond rec_yds 24.5: team not on this week's slate (bye or traded?)
+- Rome Odunze rec_yds 49.5: team not on this week's slate (bye or traded?)
+- Cade Otton rec_yds 24.5: team not on this week's slate (bye or traded?)
+- Darnell Mooney anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Christian McCaffrey rush_yds 62.5: team not on this week's slate (bye or traded?)
+- Samaje Perine rec_yds 6.5: team not on this week's slate (bye or traded?)
+- Kyle Monangai receptions 0.5: team not on this week's slate (bye or traded?)
+- Luther Burden III rec_yds 59.5: team not on this week's slate (bye or traded?)
+- Brian Thomas Jr anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Daniel Bellinger receptions 1.5: team not on this week's slate (bye or traded?)
+- Chase Brown rush_yds 37.5: team not on this week's slate (bye or traded?)
+- Jahmyr Gibbs rec_yds 31.5: team not on this week's slate (bye or traded?)
+- Trevor Lawrence anytime_td 0.5: team not on this week's slate (bye or traded?)
 - New Orleans Saints D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Greg Desrosiers Jr. anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Gunnar Helm rec_yds 20.5: team not on this week's slate (bye or traded?)
+- Sam LaPorta rec_yds 39.5: team not on this week's slate (bye or traded?)
+- Trevor Lawrence rush_yds 11.5: team not on this week's slate (bye or traded?)
+- Omarion Hampton rec_yds 10.5: team not on this week's slate (bye or traded?)
+- CJ Donaldson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Robert Henry Jr. anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Stephen Carlson rec_yds 8.5: team not on this week's slate (bye or traded?)
+- Caleb Williams anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tyler Conklin anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Travis Etienne Jr. rush_yds 47.5: team not on this week's slate (bye or traded?)
+- New York Giants Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Ted Hurst III rec_yds 20.5: team not on this week's slate (bye or traded?)
+- Noah Fant rec_yds 6.5: team not on this week's slate (bye or traded?)
+- Amon-Ra St. Brown receptions 6.5: team not on this week's slate (bye or traded?)
+- Bijan Robinson rec_yds 31.5: team not on this week's slate (bye or traded?)
+- Stefon Diggs anytime_td 0.5: team not on this week's slate (bye or traded?)
+- J. Michael Sturdivant anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Chris Godwin rec_yds 22.5: team not on this week's slate (bye or traded?)
+- Arizona Cardinals D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Pittsburgh Steelers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Bijan Robinson rush_yds 87.5: team not on this week's slate (bye or traded?)
+- Malik Nabers rec_yds 60.5: team not on this week's slate (bye or traded?)
+- Quinshon Judkins rush_yds 45.5: team not on this week's slate (bye or traded?)
+- Josh Cameron rec_yds 40.5: team not on this week's slate (bye or traded?)
+- Calvin Ridley rec_yds 18.5: team not on this week's slate (bye or traded?)
+- Olamide Zaccheaus anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Chris Olave anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jared Goff rush_yds 1.5: team not on this week's slate (bye or traded?)
+- Brock Purdy pass_yds 246.5: team not on this week's slate (bye or traded?)
+- Juwan Johnson rec_yds 18.5: team not on this week's slate (bye or traded?)
+- Houston Texans Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Shedeur Sanders rush_yds 20.5: team not on this week's slate (bye or traded?)
+- Ted Hurst III anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jakobi Meyers rec_yds 55.5: team not on this week's slate (bye or traded?)
+- Andrei Iosivas rec_yds 11.5: team not on this week's slate (bye or traded?)
+- Shedeur Sanders rush_yds 23.5: team not on this week's slate (bye or traded?)
+- Cody White anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jacob Cowing anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Scott Matlock anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Mark Redman anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Kyle Juszczyk rec_yds 2.5: team not on this week's slate (bye or traded?)
+- Arizona Cardinals Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Denver Broncos Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Drake London anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Carsen Ryan anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Justin Joly anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Trevor Lawrence pass_yds 221.5: team not on this week's slate (bye or traded?)
+- Sione Vaki rec_yds 3.5: team not on this week's slate (bye or traded?)
+- Colson Yankoff anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Savion Williams rec_yds 19.5: team not on this week's slate (bye or traded?)
+- Kyle Monangai rec_yds 4.5: team not on this week's slate (bye or traded?)
+- Jahmyr Gibbs rush_yds 105.5: team not on this week's slate (bye or traded?)
+- Tucker Kraft rec_yds 35.5: team not on this week's slate (bye or traded?)
+- Carnell Tate receptions 4.5: team not on this week's slate (bye or traded?)
+- Malachi Fields anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Quentin Johnston receptions 1.5: team not on this week's slate (bye or traded?)
+- Darnell Mooney receptions 1.5: team not on this week's slate (bye or traded?)
+- Pittsburgh Steelers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Audric Estime anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Barion Brown anytime_td 0.5: team not on this week's slate (bye or traded?)
+- New Orleans Saints Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Matthew Golden receptions 5.5: team not on this week's slate (bye or traded?)
+- Jack Endries receptions 1.5: team not on this week's slate (bye or traded?)
+- Isaiah Bond anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tennessee Titans D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Treylon Burks rec_yds 24.5: team not on this week's slate (bye or traded?)
+- Brayden Willis anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Van Jefferson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Christian Watson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Matthew Golden rec_yds 73.5: team not on this week's slate (bye or traded?)
+- Jayden Daniels anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Devaughn Vele receptions 2.5: team not on this week's slate (bye or traded?)
+- Rachaad White rush_yds 7.5: team not on this week's slate (bye or traded?)
+- Joe Burrow rush_yds 8.5: team not on this week's slate (bye or traded?)
+- Daniel Bellinger rec_yds 6.5: team not on this week's slate (bye or traded?)
+- Nate Boerkircher rec_yds 21.5: team not on this week's slate (bye or traded?)
+- Beaux Collins anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Chris Godwin anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Travis Etienne Jr. rush_yds 46.5: team not on this week's slate (bye or traded?)
+- Amon-Ra St. Brown anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Shedeur Sanders pass_yds 182.5: team not on this week's slate (bye or traded?)
+- Michael Penix Jr. anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Dyami Brown rec_yds 12.5: team not on this week's slate (bye or traded?)
+- Bijan Robinson rec_yds 35.5: team not on this week's slate (bye or traded?)
+- Tony Pollard receptions 2.5: team not on this week's slate (bye or traded?)
+- Jayden Daniels pass_yds 189.5: team not on this week's slate (bye or traded?)
+- Cam Ward rush_yds 16.5: team not on this week's slate (bye or traded?)
 - Green Bay Packers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Jacory Croskey-Merritt rec_yds 6.5: team not on this week's slate (bye or traded?)
+- Carolina Panthers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Kalif Raymond anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Mike Evans rec_yds 59.5: team not on this week's slate (bye or traded?)
+- Jared Goff pass_yds 255.5: team not on this week's slate (bye or traded?)
+- Jordyn Tyson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Treylon Burks rec_yds 23.5: team not on this week's slate (bye or traded?)
+- David Njoku receptions 1.5: team not on this week's slate (bye or traded?)
+- Malik Nabers receptions 5.5: team not on this week's slate (bye or traded?)
+- Samaje Perine rush_yds 36.5: team not on this week's slate (bye or traded?)
+- Devin Singletary receptions 2.5: team not on this week's slate (bye or traded?)
+- Jakobi Meyers receptions 4.5: team not on this week's slate (bye or traded?)
+- Andrei Iosivas receptions 1.5: team not on this week's slate (bye or traded?)
+- J.J. McCarthy pass_yds 220.5: team not on this week's slate (bye or traded?)
+- Sam Roush receptions 2.5: team not on this week's slate (bye or traded?)
+- Spencer Rattler anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Keenan Allen rec_yds 30.5: team not on this week's slate (bye or traded?)
+- Devin Singletary rec_yds 12.5: team not on this week's slate (bye or traded?)
+- Greg Desrosiers Jr. rush_yds 8.5: no stats match (rookie with no games, or name mismatch)
+- Christian McCaffrey anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Chase Brown rec_yds 17.5: team not on this week's slate (bye or traded?)
+- Juwan Johnson rec_yds 20.5: team not on this week's slate (bye or traded?)
+- James Jordan anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Josh Jacobs rush_yds 57.5: team not on this week's slate (bye or traded?)
+- Austin Ekeler rush_yds 23.5: team not on this week's slate (bye or traded?)
+- Stefon Diggs rec_yds 46.5: team not on this week's slate (bye or traded?)
+- Baker Mayfield pass_yds 192.5: team not on this week's slate (bye or traded?)
+- Chase Brown anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Atlanta Falcons D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Mike Gesicki anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Josh Jacobs receptions 2.5: team not on this week's slate (bye or traded?)
+- Nate Boerkircher anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Dylan Sampson receptions 3.5: team not on this week's slate (bye or traded?)
+- Chase Brown rush_yds 38.5: team not on this week's slate (bye or traded?)
+- Jahmyr Gibbs rush_yds 103.5: team not on this week's slate (bye or traded?)
+- Keaton Mitchell rush_yds 15.5: team not on this week's slate (bye or traded?)
+- Green Bay Packers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Sam Roush rec_yds 19.5: team not on this week's slate (bye or traded?)
+- Ladd McConkey anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Emeka Egbuka receptions 3.5: team not on this week's slate (bye or traded?)
+- Samaje Perine receptions 1.5: team not on this week's slate (bye or traded?)
+- Harold Fannin Jr. receptions 3.5: team not on this week's slate (bye or traded?)
+- Stephen Carlson receptions 1.5: team not on this week's slate (bye or traded?)
+- Carnell Tate rec_yds 52.5: team not on this week's slate (bye or traded?)
+- Cincinnati Bengals D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Samaje Perine rush_yds 37.5: team not on this week's slate (bye or traded?)
+- Caleb Williams pass_yds 222.5: team not on this week's slate (bye or traded?)
+- Demarcus Robinson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Dillon Bell anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Sam Roush anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jacksonville Jaguars Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Chase Brown rec_yds 18.5: team not on this week's slate (bye or traded?)
+- Raheim Sanders anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jahmyr Gibbs rec_yds 34.5: team not on this week's slate (bye or traded?)
+- Dylan Sampson rush_yds 15.5: team not on this week's slate (bye or traded?)
+- Christian McCaffrey rush_yds 61.5: team not on this week's slate (bye or traded?)
+- Ted Hurst III receptions 1.5: team not on this week's slate (bye or traded?)
+- Charlie Kolar anytime_td 0.5: team not on this week's slate (bye or traded?)
+- New York Giants D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Keaton Mitchell rec_yds 7.5: team not on this week's slate (bye or traded?)
+- Malachi Fields rec_yds 46.5: team not on this week's slate (bye or traded?)
+- Rome Odunze rec_yds 51.5: team not on this week's slate (bye or traded?)
+- D'Andre Swift rec_yds 15.5: team not on this week's slate (bye or traded?)
+- Trevor Lawrence rush_yds 12.5: team not on this week's slate (bye or traded?)
+- Josh Cameron rec_yds 41.5: team not on this week's slate (bye or traded?)
+- Drake London receptions 5.5: team not on this week's slate (bye or traded?)
+- Tre Harris receptions 3.5: team not on this week's slate (bye or traded?)
+- George Kittle rec_yds 53.5: team not on this week's slate (bye or traded?)
+- Dylan Sampson rec_yds 19.5: team not on this week's slate (bye or traded?)
+- Chris Rodriguez Jr. rush_yds 48.5: team not on this week's slate (bye or traded?)
+- Quinshon Judkins rec_yds 6.5: team not on this week's slate (bye or traded?)
+- Brian Thomas Jr rec_yds 21.5: team not on this week's slate (bye or traded?)
+- Caleb Williams rush_yds 18.5: team not on this week's slate (bye or traded?)
+- Skyy Moore anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Bauer Sharp anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Audric Estime rush_yds 19.5: team not on this week's slate (bye or traded?)
 - Cleveland Browns Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
 - Tennessee Titans Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Tampa Bay Buccaneers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Pittsburgh Steelers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Miami Dolphins Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Cincinnati Bengals D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Denver Broncos D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Minnesota Vikings D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Stefon Diggs rec_yds 47.5: team not on this week's slate (bye or traded?)
+- Chris Rodriguez Jr. rec_yds 3.5: team not on this week's slate (bye or traded?)
+- Jordan Love anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tony Pollard receptions 3.5: team not on this week's slate (bye or traded?)
+- Sam Roush rec_yds 20.5: team not on this week's slate (bye or traded?)
+- Tylan Wallace receptions 1.5: team not on this week's slate (bye or traded?)
+- Kaelon Black rush_yds 32.5: team not on this week's slate (bye or traded?)
+- Isaac TeSlaa rec_yds 14.5: team not on this week's slate (bye or traded?)
+- Drake London rec_yds 75.5: team not on this week's slate (bye or traded?)
+- Calvin Ridley anytime_td 0.5: team not on this week's slate (bye or traded?)
+- J.J. McCarthy pass_yds 217.5: team not on this week's slate (bye or traded?)
+- Bucky Irving rush_yds 93.5: team not on this week's slate (bye or traded?)
+- Cam Ward pass_yds 185.5: team not on this week's slate (bye or traded?)
+- Juwan Johnson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Chris Rodriguez Jr. rush_yds 46.5: team not on this week's slate (bye or traded?)
+- Jordan Watkins receptions 1.5: team not on this week's slate (bye or traded?)
+- Kameron Johnson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Kyle Pitts receptions 3.5: team not on this week's slate (bye or traded?)
+- Luke Farrell anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Samaje Perine anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Dylan Sampson rush_yds 14.5: team not on this week's slate (bye or traded?)
+- Cam Ward anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jerry Jeudy receptions 1.5: team not on this week's slate (bye or traded?)
+- Philadelphia Eagles D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Zavion Thomas anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Xavier Gipson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Bucky Irving rec_yds 18.5: team not on this week's slate (bye or traded?)
+- Josh Jacobs anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Brock Purdy rush_yds 14.5: team not on this week's slate (bye or traded?)
+- Carnell Tate anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Quinshon Judkins anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Isaac TeSlaa anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Ladd McConkey rec_yds 41.5: team not on this week's slate (bye or traded?)
+- Devin Singletary anytime_td 0.5: team not on this week's slate (bye or traded?)
+- J.J. McCarthy pass_yds 223.5: team not on this week's slate (bye or traded?)
+- Bijan Robinson receptions 3.5: team not on this week's slate (bye or traded?)
+- Jameis Winston anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Baker Mayfield pass_yds 193.5: team not on this week's slate (bye or traded?)
+- Sione Vaki rec_yds 2.5: team not on this week's slate (bye or traded?)
+- Austin Ekeler rec_yds 11.5: team not on this week's slate (bye or traded?)
+- Jerry Jeudy rec_yds 22.5: team not on this week's slate (bye or traded?)
 - Jacksonville Jaguars D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Houston Texans D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- San Francisco 49ers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- K.J. Osborn anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Cincinnati Bengals Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Houston Texans Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- San Francisco 49ers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- New England Patriots Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Los Angeles Chargers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Carolina Panthers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Elic Ayomanor rec_yds 25.5: team not on this week's slate (bye or traded?)
+- Bucky Irving anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Austin Ekeler receptions 2.5: team not on this week's slate (bye or traded?)
+- Salvon Ahmed anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Harold Fannin Jr. rec_yds 43.5: team not on this week's slate (bye or traded?)
+- Bucky Irving rec_yds 19.5: team not on this week's slate (bye or traded?)
 - Chicago Bears D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Atlanta Falcons Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- James Jordan anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Detroit Lions D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Green Bay Packers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- New Orleans Saints Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Jacksonville Jaguars Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Harold Fannin Jr. rec_yds 42.5: team not on this week's slate (bye or traded?)
+- Jordan Love pass_yds 261.5: team not on this week's slate (bye or traded?)
+- Cade Otton anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Ameer Abdullah receptions 1.5: team not on this week's slate (bye or traded?)
+- Washington Commanders D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Tony Pollard rush_yds 80.5: team not on this week's slate (bye or traded?)
+- Elic Ayomanor anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Detroit Lions Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Jameson Williams rec_yds 56.5: team not on this week's slate (bye or traded?)
+- Bryce Lance anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jacory Croskey-Merritt anytime_td 0.5: team not on this week's slate (bye or traded?)
+- LeQuint Allen Jr. anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jakobi Meyers rec_yds 56.5: team not on this week's slate (bye or traded?)
+- Chris Brooks anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jayden Daniels pass_yds 187.5: team not on this week's slate (bye or traded?)
+- Kylen Granson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Dyami Brown rec_yds 13.5: team not on this week's slate (bye or traded?)
+- Jordan Watkins rec_yds 21.5: team not on this week's slate (bye or traded?)
+- Oronde Gadsden II rec_yds 9.5: team not on this week's slate (bye or traded?)
+- Bo Melton anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Harold Fannin Jr. anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Charlie Kolar rec_yds 10.5: team not on this week's slate (bye or traded?)
+- Stephen Carlson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Cleveland Browns D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- KC Concepcion rec_yds 40.5: team not on this week's slate (bye or traded?)
+- Jacory Croskey-Merritt rush_yds 57.5: team not on this week's slate (bye or traded?)
+- Jordyn Tyson rec_yds 38.5: team not on this week's slate (bye or traded?)
+- Xavier Restrepo anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Travis Etienne Jr. anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Austin Ekeler rush_yds 22.5: team not on this week's slate (bye or traded?)
+- Tony Pollard anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Dyami Brown receptions 1.5: team not on this week's slate (bye or traded?)
+- Chase Brown rush_yds 39.5: team not on this week's slate (bye or traded?)
+- Chase Brown receptions 3.5: team not on this week's slate (bye or traded?)
+- Sam LaPorta anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tylan Wallace anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Cam Ward rush_yds 14.5: team not on this week's slate (bye or traded?)
+- Jordan Love pass_yds 262.5: team not on this week's slate (bye or traded?)
+- Cade Otton receptions 2.5: team not on this week's slate (bye or traded?)
+- Xavier Restrepo rec_yds 11.5: team not on this week's slate (bye or traded?)
+- Justin Herbert anytime_td 0.5: team not on this week's slate (bye or traded?)
+- K.J. Osborn anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Sione Vaki anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Spencer Rattler rush_yds 16.5: team not on this week's slate (bye or traded?)
+- Oscar Delp anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tee Higgins rec_yds 48.5: team not on this week's slate (bye or traded?)
+- Jordan Watkins rec_yds 20.5: team not on this week's slate (bye or traded?)
+- Stefon Diggs receptions 4.5: team not on this week's slate (bye or traded?)
+- Cade Otton rec_yds 27.5: team not on this week's slate (bye or traded?)
+- Malachi Fields receptions 3.5: team not on this week's slate (bye or traded?)
+- Devin Singletary rush_yds 43.5: team not on this week's slate (bye or traded?)
+- Mike Evans anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Josh Jacobs rec_yds 16.5: team not on this week's slate (bye or traded?)
+- Buffalo Bills D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Drew Sample anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Drake London rec_yds 76.5: team not on this week's slate (bye or traded?)
+- Jayden Daniels pass_yds 192.5: team not on this week's slate (bye or traded?)
+- Mike Evans receptions 4.5: team not on this week's slate (bye or traded?)
+- Minnesota Vikings D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- San Francisco 49ers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Elic Ayomanor rec_yds 24.5: team not on this week's slate (bye or traded?)
+- Kaelon Black anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Mike Gesicki receptions 1.5: team not on this week's slate (bye or traded?)
+- Jerome Ford anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tylan Wallace rec_yds 12.5: team not on this week's slate (bye or traded?)
+- Quinshon Judkins rush_yds 48.5: team not on this week's slate (bye or traded?)
+- Mike Gesicki receptions 2.5: team not on this week's slate (bye or traded?)
+- New England Patriots D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Jacory Croskey-Merritt rush_yds 54.5: team not on this week's slate (bye or traded?)
 - Miami Dolphins D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Dillon Bell anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- New York Giants Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Amon-Ra St. Brown rec_yds 77.5: team not on this week's slate (bye or traded?)
+- Jacob Saylors anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jaleel McLaughlin anytime_td 0.5: team not on this week's slate (bye or traded?)
+- George Kittle anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jahdae Walker anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Kyle Pitts rec_yds 33.5: team not on this week's slate (bye or traded?)
+- Calvin Ridley rec_yds 17.5: team not on this week's slate (bye or traded?)
+- Isaac TeSlaa rec_yds 13.5: team not on this week's slate (bye or traded?)
+- Dylan Sampson receptions 2.5: team not on this week's slate (bye or traded?)
+- Quinshon Judkins rec_yds 7.5: team not on this week's slate (bye or traded?)
+- Kyle Juszczyk anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Sione Vaki rush_yds 14.5: team not on this week's slate (bye or traded?)
+- Tony Pollard rush_yds 79.5: team not on this week's slate (bye or traded?)
+- Caleb Williams rush_yds 19.5: team not on this week's slate (bye or traded?)
+- Ladd McConkey receptions 3.5: team not on this week's slate (bye or traded?)
+- Tre Harris receptions 2.5: team not on this week's slate (bye or traded?)
+- Quentin Johnston anytime_td 0.5: team not on this week's slate (bye or traded?)
+- D'Andre Swift receptions 2.5: team not on this week's slate (bye or traded?)
+- Chris Godwin receptions 2.5: team not on this week's slate (bye or traded?)
+- Josh Williams anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Amar Johnson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Dyami Brown anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Gunnar Helm receptions 2.5: team not on this week's slate (bye or traded?)
+- Josh Jacobs rec_yds 18.5: team not on this week's slate (bye or traded?)
+- Kyle Pitts anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Devaughn Vele anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Nicholas Singleton anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Dohnte Meyers rec_yds 3.5: team not on this week's slate (bye or traded?)
+- Ted Hurst III rec_yds 22.5: team not on this week's slate (bye or traded?)
+- Luther Burden III receptions 4.5: team not on this week's slate (bye or traded?)
+- Cam Grandy anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Caleb Williams pass_yds 221.5: team not on this week's slate (bye or traded?)
+- Travis Hunter anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Savion Williams receptions 2.5: team not on this week's slate (bye or traded?)
+- Jerry Jeudy anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Sean Tucker rush_yds 17.5: team not on this week's slate (bye or traded?)
+- Jameson Williams anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Shedeur Sanders rush_yds 21.5: team not on this week's slate (bye or traded?)
+- Tre Harris rec_yds 34.5: team not on this week's slate (bye or traded?)
+- Drake London rec_yds 77.5: team not on this week's slate (bye or traded?)
+- Bijan Robinson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tay Martin anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Shedeur Sanders anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Rome Odunze receptions 3.5: team not on this week's slate (bye or traded?)
+- Julius Chestnut anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Ja'Marr Chase rec_yds 73.5: team not on this week's slate (bye or traded?)
+- Kyle Monangai receptions 1.5: team not on this week's slate (bye or traded?)
+- Tony Pollard rec_yds 18.5: team not on this week's slate (bye or traded?)
+- Travis Hunter rec_yds 16.5: team not on this week's slate (bye or traded?)
+- Kalif Raymond rec_yds 23.5: team not on this week's slate (bye or traded?)
+- Josh Cameron receptions 3.5: team not on this week's slate (bye or traded?)
+- Jordyn Tyson rec_yds 37.5: team not on this week's slate (bye or traded?)
+- Andrei Iosivas anytime_td 0.5: team not on this week's slate (bye or traded?)
+- D'Andre Swift anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Miami Dolphins Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Gunnar Helm rec_yds 19.5: team not on this week's slate (bye or traded?)
+- Theo Johnson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Keaton Mitchell rush_yds 14.5: team not on this week's slate (bye or traded?)
+- Bucky Irving rush_yds 92.5: team not on this week's slate (bye or traded?)
+- Jordan Love rush_yds 2.5: team not on this week's slate (bye or traded?)
 - Tampa Bay Buccaneers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Daniel Bellinger rec_yds 7.5: team not on this week's slate (bye or traded?)
+- Kyle Monangai anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Keaton Mitchell anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Rome Odunze anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Theo Wease Jr. anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Cade Otton rec_yds 25.5: team not on this week's slate (bye or traded?)
+- Elic Ayomanor receptions 2.5: team not on this week's slate (bye or traded?)
+- Quintin Morris anytime_td 0.5: team not on this week's slate (bye or traded?)
 - Buffalo Bills Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Tennessee Titans D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Harold Fannin Jr. rec_yds 39.5: team not on this week's slate (bye or traded?)
+- Chris Olave rec_yds 64.5: team not on this week's slate (bye or traded?)
+- Payne Durham anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Josh Jacobs rush_yds 56.5: team not on this week's slate (bye or traded?)
+- Cam Ward pass_yds 178.5: team not on this week's slate (bye or traded?)
+- Ja'Marr Chase rec_yds 71.5: team not on this week's slate (bye or traded?)
+- Chris Rodriguez Jr. rec_yds 5.5: team not on this week's slate (bye or traded?)
+- Minnesota Vikings Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Jalen McMillan anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jakobi Meyers rec_yds 58.5: team not on this week's slate (bye or traded?)
+- Sean Tucker rush_yds 18.5: team not on this week's slate (bye or traded?)
+- Nate Boerkircher receptions 2.5: team not on this week's slate (bye or traded?)
+- Zachariah Branch anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jahmyr Gibbs rush_yds 106.5: team not on this week's slate (bye or traded?)
+- Dohnte Meyers anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Travis Hunter rec_yds 17.5: team not on this week's slate (bye or traded?)
+- Josh Cameron anytime_td 0.5: team not on this week's slate (bye or traded?)
+- David Njoku anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tucker Kraft rec_yds 36.5: team not on this week's slate (bye or traded?)
+- Noah Fant anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Kyle Pitts rec_yds 32.5: team not on this week's slate (bye or traded?)
+- Treylon Burks anytime_td 0.5: team not on this week's slate (bye or traded?)
+- J.J. McCarthy rush_yds 14.5: team not on this week's slate (bye or traded?)
+- Brock Purdy pass_yds 256.5: team not on this week's slate (bye or traded?)
+- Xavier Restrepo rec_yds 12.5: team not on this week's slate (bye or traded?)
+- Kaleb Johnson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Christian McCaffrey rec_yds 32.5: team not on this week's slate (bye or traded?)
+- Jerry Jeudy rec_yds 21.5: team not on this week's slate (bye or traded?)
+- Treylon Burks receptions 1.5: team not on this week's slate (bye or traded?)
+- Omarion Hampton rush_yds 66.5: team not on this week's slate (bye or traded?)
+- Spencer Rattler pass_yds 202.5: team not on this week's slate (bye or traded?)
+- Sam Roush rec_yds 21.5: team not on this week's slate (bye or traded?)
+- Omarion Hampton rush_yds 63.5: team not on this week's slate (bye or traded?)
+- Omarion Hampton anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Omarion Hampton receptions 1.5: team not on this week's slate (bye or traded?)
+- KeAndre Lambert-Smith anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Phil Mafah anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Devin Singletary rush_yds 42.5: team not on this week's slate (bye or traded?)
+- Quentin Johnston rec_yds 19.5: team not on this week's slate (bye or traded?)
+- Chris Rodriguez Jr. rec_yds 4.5: team not on this week's slate (bye or traded?)
+- Darnell Mooney rec_yds 19.5: team not on this week's slate (bye or traded?)
+- Brian Thomas Jr receptions 1.5: team not on this week's slate (bye or traded?)
+- Noah Fant receptions 1.5: team not on this week's slate (bye or traded?)
+- Nate Boerkircher receptions 1.5: team not on this week's slate (bye or traded?)
+- D'Andre Swift rec_yds 16.5: team not on this week's slate (bye or traded?)
+- Detroit Lions D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Nick Muse anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Keenan Allen anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Joe Burrow rush_yds 9.5: team not on this week's slate (bye or traded?)
+- Joe Burrow pass_yds 236.5: team not on this week's slate (bye or traded?)
+- Joe Burrow anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Sean Tucker anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Ko Kieft anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Greg Desrosiers Jr. rush_yds 7.5: no stats match (rookie with no games, or name mismatch)
+- Brock Purdy pass_yds 249.5: team not on this week's slate (bye or traded?)
+- Christian McCaffrey receptions 4.5: team not on this week's slate (bye or traded?)
+- Calvin Ridley rec_yds 16.5: team not on this week's slate (bye or traded?)
+- Tez Johnson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Luther Burden III receptions 5.5: team not on this week's slate (bye or traded?)
+- Isaiah Likely rec_yds 49.5: team not on this week's slate (bye or traded?)
+- Omarion Hampton rec_yds 9.5: team not on this week's slate (bye or traded?)
+- Ja'Marr Chase rec_yds 72.5: team not on this week's slate (bye or traded?)
+- Austin Ekeler rec_yds 10.5: team not on this week's slate (bye or traded?)
+- Oronde Gadsden II anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Chicago Bears Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Sam LaPorta receptions 3.5: team not on this week's slate (bye or traded?)
+- Keaton Mitchell rec_yds 8.5: team not on this week's slate (bye or traded?)
+- Charlie Kolar rec_yds 12.5: team not on this week's slate (bye or traded?)
+- Philadelphia Eagles Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Audric Estime rush_yds 17.5: team not on this week's slate (bye or traded?)
+- Tanner Koziol anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jayden Daniels rush_yds 33.5: team not on this week's slate (bye or traded?)
+- John Bates anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Sione Vaki receptions 0.5: team not on this week's slate (bye or traded?)
+- Daniel Bellinger anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Cam Ward rush_yds 15.5: team not on this week's slate (bye or traded?)
+- Tee Higgins receptions 4.5: team not on this week's slate (bye or traded?)
+- KC Concepcion anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Carnell Tate rec_yds 50.5: team not on this week's slate (bye or traded?)
+- George Kittle receptions 4.5: team not on this week's slate (bye or traded?)
+- D'Andre Swift rush_yds 47.5: team not on this week's slate (bye or traded?)
+- Tee Higgins anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jerry Jeudy rec_yds 20.5: team not on this week's slate (bye or traded?)
+- Jordan Love pass_yds 263.5: team not on this week's slate (bye or traded?)
+- Kyle Juszczyk rec_yds 3.5: team not on this week's slate (bye or traded?)
+- Jared Goff anytime_td 0.5: team not on this week's slate (bye or traded?)
+- MarShawn Lloyd anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tucker Kraft rec_yds 34.5: team not on this week's slate (bye or traded?)
+- Keenan Allen receptions 3.5: team not on this week's slate (bye or traded?)
+- Gunnar Helm anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Washington Commanders Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Isaiah Likely anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Isaiah Likely rec_yds 52.5: team not on this week's slate (bye or traded?)
+- Charlie Woerner anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Jakobi Meyers anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Dylan Sampson anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Matthew Golden anytime_td 0.5: team not on this week's slate (bye or traded?)
+- Tampa Bay Buccaneers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Juwan Johnson receptions 2.5: team not on this week's slate (bye or traded?)
+- Austin Ekeler anytime_td 0.5: team not on this week's slate (bye or traded?)
