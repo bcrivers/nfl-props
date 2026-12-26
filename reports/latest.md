@@ -1,5 +1,5 @@
-# NFL Props Slate: 2026 Week 15
-Generated Sun Dec 20 2026 07:00 PM. Player stats through 2026 week 15. 1075 lines scored, 361 clear the 3% edge bar.
+# NFL Props Slate: 2026 Week 16
+Generated Sat Dec 26 2026 10:32 PM. Player stats through 2026 week 16. 771 lines scored, 270 clear the 3% edge bar.
 
 Columns: proj = model projection. p_model = model chance the pick hits. p_fair = market's no-vig chance. edge = p_model minus p_fair. EV = expected profit per $1 at the listed odds. rank = row in the CSV, use it with the parlay command.
 
@@ -7,160 +7,152 @@ Columns: proj = model projection. p_model = model chance the pick hits. p_fair =
 Market line next to a simple model estimate. Game lines are the sharpest markets in sports: treat the model columns as context, not edges. Win % is the no-vig market chance the home team wins.
 | Game | Spread (home) | Total | ML (away / home) | Home win % | Model total | Model spread | Model home win % |
 |---|---|---|---|---|---|---|---|
-| ATL @ WAS | -5.5 | 41.5 | +210 / -252 | 69% | 44.8 | -5.4 | 66% |
-| CIN @ CAR | +3.5 | 55.5 | -183 / +154 | 38% | 51.7 | +0.4 | 49% |
-| NO @ TB | -6.5 | 42.5 | +250 / -303 | 72% | 47.2 | -5.9 | 67% |
-| CLE @ NYG | -3 | 41.5 | +130 / -155 | 58% | 43.2 | -1.9 | 56% |
-| IND @ TEN | +1.5 | 47.5 | -117 / -101 | 48% | 47.9 | -0.8 | 52% |
-| BAL @ PIT | -2.5 | 40.5 | +120 / -145 | 57% | 44.5 | -5.5 | 66% |
-| MIA @ GB | -13.5 | 43.0 | +675 / -1000 | 88% | 44.7 | -8.1 | 73% |
-| JAX @ HOU | -4 | 40.5 | +170 / -210 | 65% | 45.3 | +1.4 | 46% |
-| NYJ @ ARI | +4.5 | 43.0 | -235 / +190 | 33% | 46.7 | +1 | 47% |
-| DEN @ LV | +7 | 45.0 | -300 / +250 | 28% | 48.7 | +1.6 | 45% |
-| DAL @ LA | -3.5 | 51.5 | +176 / -210 | 65% | 50.5 | -4.7 | 64% |
-| DET @ MIN | -4.5 | 44.5 | +166 / -199 | 64% | 43.2 | -1.6 | 55% |
+| TB @ ATL | +3 | 41.5 | -171 / +144 | 39% | 44.8 | +0.4 | 49% |
+| NE @ NYJ | -2.5 | 40.5 | +120 / -145 | 57% | 44.6 | -1.4 | 54% |
+| ARI @ NO | -6.5 | 45.0 | +232 / -284 | 71% | 49.1 | -5.9 | 67% |
+| LAC @ MIA | +4 | 42.0 | -220 / +180 | 34% | 42.9 | -1 | 53% |
+| CLE @ BAL | -3 | 41.5 | +135 / -160 | 59% | 43.7 | -1 | 53% |
+| CAR @ PIT | +3 | 42.5 | -155 / +130 | 42% | 46.9 | -2.2 | 56% |
+| TEN @ LV | -3 | 51.5 | +130 / -155 | 58% | 51.1 | -3.7 | 61% |
+| SF @ KC | +2.5 | 47.0 | -155 / +131 | 42% | 45.8 | -0.9 | 52% |
+| JAX @ DAL | +3.5 | 55.5 | -210 / +175 | 35% | 51.2 | +2.8 | 42% |
 
 ## Game environment
 | Game | Total | Implied (away / home) | Roof | Wind |
 |---|---|---|---|---|
-| CIN @ CAR (2026-12-20) | 56.5 | 30.0 / 26.5 | outdoors |  |
-| MIA @ GB (2026-12-20) | 45.5 | 16.0 / 29.5 | outdoors |  |
-| JAX @ HOU (2026-12-20) | 40.5 | 18.5 / 22.0 |  |  |
-| CLE @ NYG (2026-12-20) | 40.5 | 19.0 / 21.5 | outdoors |  |
-| BAL @ PIT (2026-12-20) | 39.5 | 18.5 / 21.0 | outdoors |  |
-| NO @ TB (2026-12-20) | 43.5 | 18.5 / 25.0 | outdoors |  |
-| IND @ TEN (2026-12-20) | 47.5 | 23.0 / 24.5 | outdoors |  |
-| ATL @ WAS (2026-12-20) | 43.5 | 19.0 / 24.5 | outdoors |  |
-| NYJ @ ARI (2026-12-20) | 42.5 | 23.5 / 19.0 |  |  |
-| DAL @ LA (2026-12-20) | 51.5 | 24.0 / 27.5 | dome |  |
-| DEN @ LV (2026-12-20) | 44.5 | 25.5 / 19.0 | dome |  |
-| DET @ MIN (2026-12-20) | 45.5 | 21.0 / 24.5 | dome |  |
-| NE @ KC (2026-12-21) | 36.5 | 13.0 / 23.5 | outdoors |  |
+| CIN @ IND (2026-12-26) | 53.5 | 31.5 / 22.0 |  |  |
+| WAS @ MIN (2026-12-26) | 41.5 | 17.2 / 24.2 | dome |  |
+| TB @ ATL (2026-12-27) | 41.5 | 22.5 / 19.0 |  |  |
+| CLE @ BAL (2026-12-27) | 41.5 | 19.2 / 22.2 | outdoors |  |
+| LAC @ MIA (2026-12-27) | 42.5 | 23.5 / 19.0 | outdoors |  |
+| ARI @ NO (2026-12-27) | 45.5 | 19.5 / 26.0 | dome |  |
+| NE @ NYJ (2026-12-27) | 40.5 | 19.0 / 21.5 | outdoors |  |
+| CAR @ PIT (2026-12-27) | 42.5 | 22.8 / 19.8 | outdoors |  |
+| TEN @ LV (2026-12-27) | 51.5 | 24.2 / 27.2 | dome |  |
+| SF @ KC (2026-12-27) | 46.5 | 24.5 / 22.0 | outdoors |  |
+| JAX @ DAL (2026-12-27) | 55.5 | 29.5 / 26.0 |  |  |
+| NYG @ DET (2026-12-28) | 50.5 | 22.2 / 28.2 | dome |  |
 
 ## Top plays (no flags)
 | rank | Player | Market | Pick | Odds (book) | proj | last 5 | hit | p_model | p_fair | edge | EV |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 35 | Andrei Iosivas (WR, CIN vs CAR) | receptions | over 1.5 | +168 (fanduel) | 2.5 | 3, 2, 1, 2, 2 | 4/5 | 46% | 36% | 10% | +0.25 |
-| 43 | Josh Williams (RB, TB vs NO) | receptions | under 1.5 | +135 (betmgm) | 0.9 | 3, 0, 0, 0, 0 | 1/5 | 52% | 41% | 10% | +0.22 |
-| 83 | Parker Washington (WR, JAX vs HOU) | anytime_td | over 0.5 | +300 (draftkings) | 0.5 | 0, 1, 1, 0, 0 | 2/5 | 29% | 24% | 4% | +0.15 |
-| 86 | Kayshon Boutte (WR, HOU vs JAX) | receptions | over 1.5 | +155 (betmgm) | 2.1 | 2, 0, 4, 1, 2 | 3/5 | 45% | 38% | 8% | +0.15 |
-| 100 | Raheim Sanders (RB, CLE vs NYG) | rush_yds | under 46.5 | -115 (draftkings) | 28.1 | 107, 13, 0, 12, 9 | 1/5 | 61% | 51% | 10% | +0.14 |
-| 102 | Spencer Rattler (QB, NO vs TB) | rush_yds | under 18.5 | -112 (draftkings) | 11.8 | 18, 25, 0, 0, 12 | 1/5 | 60% | 50% | 10% | +0.13 |
-| 107 | Zachariah Branch (WR, ATL vs WAS) | rec_yds | under 17.5 | -120 (betmgm) | 11.0 | 22, 14, 0, 9, 9 | 1/5 | 61% | 51% | 10% | +0.12 |
-| 108 | Anthony Richardson (QB, IND vs TEN) | rush_yds | under 49.5 | -115 (draftkings) | 32.4 | 61, 53, 2, 4, 0 | 2/5 | 60% | 51% | 10% | +0.12 |
-| 114 | Raheim Sanders (RB, CLE vs NYG) | rush_yds | under 45.5 | -118 (betmgm) | 28.1 | 107, 13, 0, 12, 9 | 1/5 | 61% | 51% | 10% | +0.12 |
-| 117 | Anthony Richardson (QB, IND vs TEN) | rush_yds | under 47.5 | -113 (fanduel) | 32.4 | 61, 53, 2, 4, 0 | 2/5 | 59% | 50% | 9% | +0.12 |
-| 131 | Spencer Rattler (QB, NO vs TB) | rush_yds | under 16.5 | -111 (betmgm) | 11.8 | 18, 25, 0, 0, 12 | 2/5 | 58% | 49% | 9% | +0.11 |
-| 132 | Cam Skattebo (RB, NYG vs CLE) | receptions | over 1.5 | +175 (draftkings) | 1.6 | 1, 1, 3, 3, 1 | 2/5 | 40% | 37% | 4% | +0.11 |
-| 134 | Anthony Richardson (QB, IND vs TEN) | rush_yds | under 46.5 | -115 (betmgm) | 32.4 | 61, 53, 2, 4, 0 | 2/5 | 59% | 50% | 9% | +0.10 |
-| 137 | Kyren Williams (RB, LA vs DAL) | rush_yds | over 37.5 | -109 (draftkings) | 55.7 | 35, 14, 46, 23, 45 | 2/5 | 58% | 50% | 8% | +0.10 |
-| 144 | Derrick Henry (RB, BAL vs PIT) | rush_yds | under 62.5 | -114 (draftkings) | 47.7 | 26, 83, 94, 10, 57 | 2/5 | 58% | 50% | 8% | +0.10 |
-| 151 | Derrick Henry (RB, BAL vs PIT) | rush_yds | under 61.5 | -113 (fanduel) | 47.7 | 26, 83, 94, 10, 57 | 2/5 | 58% | 50% | 8% | +0.09 |
-| 154 | Reggie Virgil (WR, ARI vs NYJ) | receptions | under 1.5 | +100 (betmgm) | 1.1 | 2, 1, 0, 2 | 2/4 | 55% | 49% | 6% | +0.09 |
-| 155 | Kyren Williams (RB, LA vs DAL) | rush_yds | over 36.5 | -115 (betmgm) | 55.7 | 35, 14, 46, 23, 45 | 2/5 | 58% | 50% | 8% | +0.09 |
-| 172 | Tyler Warren (TE, IND vs TEN) | rec_yds | under 37.5 | -109 (draftkings) | 31.5 | 34, 63, 22, 1, 44 | 2/5 | 56% | 50% | 7% | +0.08 |
-| 178 | Chris Bell (WR, MIA vs GB) | rec_yds | under 25.5 | -113 (fanduel) | 20.7 | 36, 33, 24, 8, 0 | 2/5 | 57% | 50% | 7% | +0.08 |
-| 180 | Chris Bell (WR, MIA vs GB) | rec_yds | under 24.5 | -112 (draftkings) | 20.7 | 36, 33, 24, 8, 0 | 2/5 | 57% | 50% | 7% | +0.08 |
-| 189 | Tony Pollard (RB, TEN vs IND) | rec_yds | under 19.5 | -113 (fanduel) | 16.9 | 16, 2, 17, 0, 66 | 1/5 | 57% | 50% | 7% | +0.07 |
-| 190 | Tyler Warren (TE, IND vs TEN) | rec_yds | under 38.5 | -111 (betmgm) | 31.5 | 34, 63, 22, 1, 44 | 2/5 | 56% | 49% | 7% | +0.07 |
-| 200 | Jack Endries (TE, CIN vs CAR) | receptions | over 1.5 | +110 (draftkings) | 2.0 | 2, 1, 3, 4, 1 | 3/5 | 51% | 47% | 4% | +0.07 |
-| 207 | Dalton Schultz (TE, HOU vs JAX) | receptions | under 2.5 | +112 (fanduel) | 2.2 | 3, 1, 3, 1, 1 | 2/5 | 50% | 46% | 5% | +0.07 |
+| 56 | Omar Cooper Jr. (WR, NYJ vs NE) | receptions | over 2.5 | +119 (draftkings) | 3.9 | 1, 3, 8, 5, 6 | 4/5 | 53% | 44% | 9% | +0.16 |
+| 63 | Quinshon Judkins (RB, CLE vs BAL) | receptions | over 1.5 | +138 (draftkings) | 2.3 | 2, 2, 3, 1, 2 | 4/5 | 48% | 40% | 8% | +0.14 |
+| 80 | Emmett Johnson (RB, KC vs SF) | receptions | over 1.5 | +118 (fanduel) | 2.5 | 0, 0, 3, 4, 4 | 3/5 | 52% | 44% | 8% | +0.13 |
+| 93 | Ryan Flournoy (WR, DAL vs JAX) | rec_yds | over 28.5 | -110 (draftkings) | 47.4 | 32, 33, 11, 71, 53 | 4/5 | 59% | 50% | 9% | +0.12 |
+| 102 | Jahan Dotson (WR, ATL vs TB) | receptions | under 2.5 | +134 (draftkings) | 2.1 | 4, 1, 3, 2, 2 | 2/5 | 48% | 40% | 7% | +0.11 |
+| 103 | Spencer Rattler (QB, NO vs ARI) | rush_yds | under 18.5 | -111 (draftkings) | 13.8 | 14, 18, 25, 0, 0 | 1/5 | 58% | 50% | 8% | +0.11 |
+| 106 | Germie Bernard (WR, PIT vs CAR) | receptions | over 3.5 | +135 (draftkings) | 4.1 | 6, 3, 1, 1, 6 | 2/5 | 47% | 42% | 5% | +0.11 |
+| 109 | Malik Willis (QB, MIA vs LAC) | pass_yds | under 192.5 | -111 (draftkings) | 159.5 | 110, 128, 211, 208, 137 | 2/5 | 58% | 50% | 8% | +0.10 |
+| 116 | Ryan Flournoy (WR, DAL vs JAX) | rec_yds | over 29.5 | -114 (fanduel) | 47.4 | 32, 33, 11, 71, 53 | 4/5 | 58% | 50% | 8% | +0.10 |
+| 126 | Malik Willis (QB, MIA vs LAC) | rush_yds | under 26.5 | -109 (draftkings) | 22.3 | 38, 7, 2, 37, 74 | 3/5 | 57% | 50% | 7% | +0.09 |
+| 138 | Elic Ayomanor (WR, TEN vs LV) | rec_yds | under 52.5 | -110 (draftkings) | 43.6 | 70, 38, 24, 28, 27 | 1/5 | 57% | 50% | 7% | +0.09 |
+| 140 | Ryan Flournoy (WR, DAL vs JAX) | receptions | over 3.5 | +125 (betmgm) | 4.4 | 5, 4, 1, 6, 2 | 3/5 | 48% | 42% | 6% | +0.08 |
+| 141 | Daniel Jones (QB, IND vs CIN) | pass_yds | under 201.5 | -112 (draftkings) | 173.1 | 144, 108, 180, 144, 108 | 0/5 | 57% | 50% | 7% | +0.08 |
+| 150 | Jahan Dotson (WR, ATL vs TB) | receptions | under 3.5 | -165 (betmgm) | 2.1 | 4, 1, 3, 2, 2 | 1/5 | 67% | 60% | 7% | +0.08 |
+| 152 | Malik Willis (QB, MIA vs LAC) | pass_yds | under 188.5 | -115 (betmgm) | 159.5 | 110, 128, 211, 208, 137 | 2/5 | 57% | 50% | 8% | +0.07 |
+| 153 | Daniel Jones (QB, IND vs CIN) | pass_yds | under 200.5 | -113 (fanduel) | 173.1 | 144, 108, 180, 144, 108 | 0/5 | 57% | 50% | 7% | +0.07 |
+| 154 | Spencer Rattler (QB, NO vs ARI) | rush_yds | under 17.5 | -118 (betmgm) | 13.8 | 14, 18, 25, 0, 0 | 2/5 | 58% | 51% | 8% | +0.07 |
+| 165 | Baker Mayfield (QB, TB vs ATL) | rush_yds | under 16.5 | -113 (draftkings) | 14.2 | 32, 0, 20, 20, 36 | 4/5 | 57% | 50% | 7% | +0.07 |
+| 168 | Elic Ayomanor (WR, TEN vs LV) | receptions | under 4.5 | -135 (draftkings) | 3.2 | 6, 4, 2, 2, 3 | 1/5 | 61% | 54% | 7% | +0.07 |
+| 169 | Mason Taylor (TE, NYJ vs NE) | rec_yds | over 21.5 | -113 (fanduel) | 33.2 | 47, 54, 50, 25, 20 | 4/5 | 57% | 50% | 7% | +0.07 |
+| 171 | Elic Ayomanor (WR, TEN vs LV) | rec_yds | under 51.5 | -113 (fanduel) | 43.6 | 70, 38, 24, 28, 27 | 1/5 | 57% | 50% | 7% | +0.07 |
+| 172 | Josh Williams (RB, TB vs ATL) | receptions | under 2.5 | -112 (draftkings) | 1.9 | 4, 3, 0, 0, 0 | 2/5 | 56% | 50% | 6% | +0.07 |
+| 177 | Bryce Young (QB, CAR vs PIT) | pass_yds | over 228.5 | -113 (fanduel) | 278.2 | 340, 312, 255, 304, 254 | 5/5 | 57% | 50% | 7% | +0.07 |
+| 181 | Cade Otton (TE, TB vs ATL) | receptions | over 3.5 | +140 (fanduel) | 3.8 | 2, 9, 4, 5, 1 | 3/5 | 44% | 41% | 3% | +0.07 |
+| 182 | Tony Pollard (RB, TEN vs LV) | rec_yds | under 16.5 | -109 (draftkings) | 15.7 | 15, 16, 2, 17, 0 | 1/5 | 56% | 50% | 6% | +0.07 |
 
 ## Edges with flags (verify before betting)
 | rank | Player | Market | Pick | Odds (book) | proj | last 5 | hit | p_model | p_fair | edge | EV | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 32 | Cody White (WR, MIN vs DET) | rec_yds | over 0.5 | +104 (draftkings) | 9.1 | 0, 0, 0, 22, 4 | 2/5 | 62% | 46% | 15% | +0.26 | line far from history: new role?; fringe player line; huge gap vs market: check news/role; target share down (7% -> 1% last 3) |
-| 39 | Josh Williams (RB, TB vs NO) | rush_yds | under 22.5 | -114 (draftkings) | 1.5 | 0, 0, 0, 11, 0 | 0/5 | 65% | 50% | 15% | +0.22 | line far from history: new role? |
-| 40 | Josh Williams (RB, TB vs NO) | rush_yds | under 21.5 | -113 (fanduel) | 1.5 | 0, 0, 0, 11, 0 | 0/5 | 65% | 50% | 15% | +0.22 | line far from history: new role? |
-| 41 | Sean Tucker (RB, TB vs NO) | rush_yds | under 67.5 | -113 (draftkings) | 13.0 | 24, 0, 0, 0, 0 | 0/5 | 65% | 50% | 14% | +0.22 | line far from history: new role? |
-| 44 | Andrei Iosivas (WR, CIN vs CAR) | rec_yds | over 10.5 | -111 (betmgm) | 33.5 | 45, 51, 7, 12, 10 | 3/5 | 64% | 50% | 14% | +0.22 | line far from history: new role?; fringe player line |
-| 45 | Sean Tucker (RB, TB vs NO) | rush_yds | under 65.5 | -113 (fanduel) | 13.0 | 24, 0, 0, 0, 0 | 0/5 | 64% | 50% | 14% | +0.22 | line far from history: new role? |
-| 46 | Jakobi Meyers (WR, JAX vs HOU) | receptions | over 3.5 | +130 (draftkings) | 5.2 | 9, 9, 6, 4, 3 | 4/5 | 53% | 43% | 10% | +0.21 | target share up (17% -> 38% last 3) |
-| 47 | Andrei Iosivas (WR, CIN vs CAR) | rec_yds | over 9.5 | -113 (fanduel) | 33.5 | 45, 51, 7, 12, 10 | 4/5 | 64% | 50% | 14% | +0.21 | line far from history: new role?; fringe player line |
-| 48 | Simi Fehoko (WR, ARI vs NYJ) | receptions | under 1.5 | +146 (draftkings) | 1.0 | 1, 4, 1, 1, 0 | 1/5 | 49% | 38% | 11% | +0.21 | role change (0 last season -> 1 this season); target share up (2% -> 15% last 3) |
-| 49 | Sean Tucker (RB, TB vs NO) | rush_yds | under 70.5 | -115 (betmgm) | 13.0 | 24, 0, 0, 0, 0 | 0/5 | 65% | 50% | 15% | +0.21 | line far from history: new role? |
-| 51 | Bryce Young (QB, CAR vs CIN) | rush_yds | under 3.5 | +106 (fanduel) | 1.8 | -3, 0, 0, -2, 1 | 0/5 | 58% | 46% | 13% | +0.20 | role change (14 last season -> 3 this season); line far from history: new role?; fringe player line |
-| 52 | Quinn Ewers (QB, JAX vs HOU) | rush_yds | under 6.5 | -105 (draftkings) | 3.0 | 0, 9, 5, 5, 0 | 1/5 | 61% | 49% | 12% | +0.20 | line far from history: new role?; fringe player line; only 1 game this season |
-| 54 | Jaylen Wright (RB, MIA vs GB) | rush_yds | under 21.5 | -113 (fanduel) | 8.1 | 21, 1, 0, 10, -2 | 0/5 | 63% | 50% | 13% | +0.19 | role change (32 last season -> 6 this season); line far from history: new role? |
-| 57 | Kaytron Allen (RB, MIA vs GB) | rush_yds | under 44.5 | -113 (fanduel) | 16.5 | 55, 20, 0, 0, 0 | 1/5 | 63% | 50% | 13% | +0.19 | line far from history: new role? |
-| 58 | Jakobi Meyers (WR, JAX vs HOU) | rec_yds | over 29.5 | -113 (draftkings) | 65.6 | 88, 83, 60, 85, 34 | 5/5 | 63% | 50% | 13% | +0.18 | line far from history: new role?; target share up (17% -> 38% last 3) |
+| 18 | Roman Wilson (WR, PIT vs CAR) | rec_yds | over 5.5 | -102 (fanduel) | 28.1 | 0, 20, 31, 37, 43 | 4/5 | 64% | 50% | 14% | +0.27 | role change (18 last season -> 32 this season); line far from history: new role?; fringe player line; target share down (13% -> 4% last 3) |
+| 25 | Chris Rodriguez Jr. (RB, JAX vs DAL) | rush_yds | over 9.5 | -114 (fanduel) | 31.0 | 15, 17, 38, 28, 5 | 4/5 | 65% | 50% | 15% | +0.22 | line far from history: new role?; fringe player line |
+| 26 | Carson Beck (QB, ARI vs NO) | pass_yds | under 212.5 | -112 (draftkings) | 130.3 | 151, 108 | 0/2 | 64% | 50% | 14% | +0.21 | only 2 games this season |
+| 28 | Josh Williams (RB, TB vs ATL) | rush_yds | under 10.5 | -111 (betmgm) | 3.0 | 7, 0, 0, 0, 11 | 1/5 | 64% | 50% | 14% | +0.21 | line far from history: new role?; fringe player line |
+| 30 | Carson Beck (QB, ARI vs NO) | pass_yds | under 213.5 | -113 (fanduel) | 130.3 | 151, 108 | 0/2 | 64% | 50% | 14% | +0.21 | only 2 games this season |
+| 34 | Josh Williams (RB, TB vs ATL) | rush_yds | under 11.5 | -113 (fanduel) | 3.0 | 7, 0, 0, 0, 11 | 0/5 | 64% | 50% | 14% | +0.20 | line far from history: new role?; fringe player line |
+| 38 | Brian Robinson Jr. (RB, ATL vs TB) | rush_yds | under 59.5 | -112 (draftkings) | 27.1 | 36, 1, 16, 62, 50 | 1/5 | 63% | 50% | 13% | +0.19 | line far from history: new role? |
+| 40 | Sean Tucker (RB, TB vs ATL) | rush_yds | under 74.5 | -112 (draftkings) | 28.4 | 93, 24, 0, 0, 0 | 1/5 | 63% | 50% | 13% | +0.19 | line far from history: new role? |
+| 42 | Sean Tucker (RB, TB vs ATL) | rush_yds | under 75.5 | -113 (fanduel) | 28.4 | 93, 24, 0, 0, 0 | 1/5 | 63% | 50% | 13% | +0.19 | line far from history: new role? |
+| 43 | Bryce Young (QB, CAR vs PIT) | rush_yds | under 3.5 | +100 (fanduel) | 2.1 | 9, -3, 0, 0, -2 | 1/5 | 59% | 48% | 11% | +0.19 | role change (14 last season -> 4 this season); fringe player line |
+| 44 | Khalil Herbert (RB, ATL vs TB) | rush_yds | under 9.5 | -113 (fanduel) | 3.7 | 0, 0, 0, 0, 7 | 0/5 | 63% | 50% | 12% | +0.18 | role change (10 last season -> 4 this season); line far from history: new role?; fringe player line |
+| 45 | Sean Tucker (RB, TB vs ATL) | rush_yds | under 78.5 | -115 (betmgm) | 28.4 | 93, 24, 0, 0, 0 | 1/5 | 63% | 50% | 13% | +0.18 | line far from history: new role? |
+| 46 | Quinshon Judkins (RB, CLE vs BAL) | rec_yds | over 6.5 | -105 (betmgm) | 16.3 | 27, 24, 33, 2, 24 | 4/5 | 60% | 50% | 11% | +0.18 | line far from history: new role?; fringe player line |
+| 47 | Josh Cameron (WR, JAX vs DAL) | rec_yds | over 15.5 | -114 (draftkings) | 37.6 | 25, 49, 15, 58, 44 | 4/5 | 63% | 50% | 12% | +0.18 | line far from history: new role?; target share up (9% -> 16% last 3) |
+| 48 | Brian Robinson Jr. (RB, ATL vs TB) | rush_yds | under 57.5 | -115 (betmgm) | 27.1 | 36, 1, 16, 62, 50 | 1/5 | 63% | 50% | 13% | +0.17 | line far from history: new role? |
 
 ## Longshot TD lottery (odds longer than +400, for fun money only)
 | rank | Player | Market | Pick | Odds (book) | proj | last 5 | hit | p_model | p_fair | edge | EV | Flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Chris Rodriguez Jr. (RB, JAX vs HOU) | anytime_td | over 0.5 | +1600 (fanduel) | 0.4 | 0, 3, 0, 0, 1 | 2/5 | 14% | 6% | 8% | +1.34 | huge gap vs market: check news/role |
-| 2 | Devin Singletary (RB, NYG vs CLE) | anytime_td | over 0.5 | +1600 (draftkings) | 0.3 | 0, 1, 0, 0, 0 | 1/5 | 12% | 7% | 5% | +1.01 |  |
-| 8 | MarShawn Lloyd (RB, GB vs MIA) | anytime_td | over 0.5 | +1000 (draftkings) | 0.3 | 0, 0, 0, 0, 0 | 0/5 | 14% | 9% | 4% | +0.52 |  |
-| 24 | Brian Robinson Jr. (RB, ATL vs WAS) | anytime_td | over 0.5 | +650 (fanduel) | 0.3 | 0, 0, 3, 1, 0 | 2/5 | 18% | 14% | 3% | +0.31 | Questionable (Hamstring) |
-| 25 | Josh Cameron (WR, JAX vs HOU) | anytime_td | over 0.5 | +850 (betmgm) | 0.2 | 0, 0, 0, 0, 1 | 1/5 | 14% | 11% | 3% | +0.31 |  |
+| 4 | Chris Rodriguez Jr. (RB, JAX vs DAL) | anytime_td | over 0.5 | +600 (fanduel) | 0.5 | 0, 0, 3, 0, 0 | 1/5 | 21% | 15% | 6% | +0.49 |  |
+| 3 | Emmett Johnson (RB, KC vs SF) | anytime_td | over 0.5 | +700 (fanduel) | 0.4 | 0, 0, 0, 1, 1 | 2/5 | 19% | 14% | 5% | +0.50 |  |
+| 7 | Raheim Sanders (RB, CLE vs BAL) | anytime_td | over 0.5 | +750 (draftkings) | 0.3 | 1, 2, 0, 0, 0 | 2/5 | 16% | 11% | 5% | +0.38 |  |
+| 35 | Reggie Virgil (WR, ARI vs NO) | anytime_td | over 0.5 | +460 (fanduel) | 0.4 | 1, 2, 0, 0, 0 | 2/5 | 21% | 17% | 4% | +0.20 |  |
+| 5 | Kyle Juszczyk (FB, SF vs KC) | anytime_td | over 0.5 | +1100 (fanduel) | 0.2 | 1, 1, 0, 0, 0 | 2/5 | 12% | 8% | 4% | +0.48 |  |
+| 2 | Efton Chism III (WR, NE vs NYJ) | anytime_td | over 0.5 | +2200 (fanduel) | 0.2 | 0, 0, 1, 0, 0 | 1/5 | 7% | 4% | 3% | +0.70 |  |
 
 ## Suggested cross-game parlays
 Built only from unflagged legs in different games, assuming independence. Fair = model's true odds; payout = what the book pays if you parlay the listed prices.
 
-1. #35 Andrei Iosivas over 1.5 receptions; #43 Josh Williams under 1.5 receptions; #83 Parker Washington over 0.5 anytime_td. Hit 7%, fair +1337, pays +2419, EV +0.75
-2. #35 Andrei Iosivas over 1.5 receptions; #43 Josh Williams under 1.5 receptions; #86 Kayshon Boutte over 1.5 receptions. Hit 11%, fair +818, pays +1506, EV +0.75
-3. #35 Andrei Iosivas over 1.5 receptions; #43 Josh Williams under 1.5 receptions; #100 Raheim Sanders under 46.5 rush_yds. Hit 15%, fair +584, pays +1077, EV +0.72
-4. #35 Andrei Iosivas over 1.5 receptions; #43 Josh Williams under 1.5 receptions; #107 Zachariah Branch under 17.5 rec_yds. Hit 15%, fair +576, pays +1055, EV +0.71
-5. #35 Andrei Iosivas over 1.5 receptions; #43 Josh Williams under 1.5 receptions; #108 Anthony Richardson under 49.5 rush_yds. Hit 15%, fair +590, pays +1077, EV +0.71
-6. #35 Andrei Iosivas over 1.5 receptions; #43 Josh Williams under 1.5 receptions; #114 Raheim Sanders under 45.5 rush_yds. Hit 15%, fair +585, pays +1064, EV +0.70
-7. #35 Andrei Iosivas over 1.5 receptions; #43 Josh Williams under 1.5 receptions; #117 Anthony Richardson under 47.5 rush_yds. Hit 14%, fair +600, pays +1087, EV +0.70
-8. #35 Andrei Iosivas over 1.5 receptions; #43 Josh Williams under 1.5 receptions; #132 Cam Skattebo over 1.5 receptions. Hit 10%, fair +933, pays +1632, EV +0.68
+1. #56 Omar Cooper Jr. over 2.5 receptions; #63 Quinshon Judkins over 1.5 receptions; #80 Emmett Johnson over 1.5 receptions. Hit 13%, fair +660, pays +1036, EV +0.49
+2. #56 Omar Cooper Jr. over 2.5 receptions; #63 Quinshon Judkins over 1.5 receptions; #93 Ryan Flournoy over 28.5 rec_yds. Hit 15%, fair +568, pays +895, EV +0.49
+3. #56 Omar Cooper Jr. over 2.5 receptions; #63 Quinshon Judkins over 1.5 receptions; #102 Jahan Dotson under 2.5 receptions. Hit 12%, fair +726, pays +1120, EV +0.48
+4. #56 Omar Cooper Jr. over 2.5 receptions; #63 Quinshon Judkins over 1.5 receptions; #103 Spencer Rattler under 18.5 rush_yds. Hit 15%, fair +572, pays +891, EV +0.48
+5. #56 Omar Cooper Jr. over 2.5 receptions; #63 Quinshon Judkins over 1.5 receptions; #106 Germie Bernard over 3.5 receptions. Hit 12%, fair +733, pays +1125, EV +0.47
+6. #56 Omar Cooper Jr. over 2.5 receptions; #63 Quinshon Judkins over 1.5 receptions; #109 Malik Willis under 192.5 pass_yds. Hit 15%, fair +576, pays +891, EV +0.46
+7. #56 Omar Cooper Jr. over 2.5 receptions; #80 Emmett Johnson over 1.5 receptions; #93 Ryan Flournoy over 28.5 rec_yds. Hit 16%, fair +523, pays +811, EV +0.46
+8. #56 Omar Cooper Jr. over 2.5 receptions; #63 Quinshon Judkins over 1.5 receptions; #116 Ryan Flournoy over 29.5 rec_yds. Hit 15%, fair +572, pays +878, EV +0.46
 
 ## Not scored
-- Dallas Cowboys D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Cleveland Browns D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- James Jordan anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Will Howard anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- San Francisco 49ers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Arizona Cardinals D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Will Howard pass_yds 179.5: no stats match (rookie with no games, or name mismatch)
+- Will Howard pass_yds 176.5: no stats match (rookie with no games, or name mismatch)
+- New England Patriots D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
 - Atlanta Falcons Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Shawn Bowman anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Pittsburgh Steelers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Carolina Panthers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Miami Dolphins Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Dallas Cowboys Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Atlanta Falcons D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Los Angeles Rams D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Indianapolis Colts D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Carolina Panthers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Pittsburgh Steelers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Dillon Bell anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Washington Commanders Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Tennessee Titans D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Zonovan Knight anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Jalen Moreno-Cropper anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Cincinnati Bengals D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- New York Giants Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Jacksonville Jaguars D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- New York Jets D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Denver Broncos Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Denver Broncos D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- San Francisco 49ers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Lake McRee anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Los Angeles Chargers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
 - Tennessee Titans Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- New York Giants D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Jacksonville Jaguars Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Minnesota Vikings D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Detroit Lions Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Nick Vannett anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Houston Texans Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Los Angeles Rams Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Adam Randall anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Washington Commanders D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Green Bay Packers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Cleveland Browns D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Luke Grimm anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
 - Baltimore Ravens D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Minnesota Vikings Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Jalen Moreno-Cropper anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Carolina Panthers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
 - Arizona Cardinals Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
 - Las Vegas Raiders Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Green Bay Packers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Las Vegas Raiders D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Tampa Bay Buccaneers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- New York Jets Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- New Orleans Saints D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Houston Texans D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Zonovan Knight rush_yds 28.5: no stats match (rookie with no games, or name mismatch)
-- Phillip Dorsett II anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Cincinnati Bengals Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Arizona Cardinals D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Cleveland Browns Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Justin Joly anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Baltimore Ravens Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Tampa Bay Buccaneers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Will Howard rush_yds 17.5: no stats match (rookie with no games, or name mismatch)
+- Miami Dolphins Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
 - New Orleans Saints Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Las Vegas Raiders D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
 - Miami Dolphins D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Detroit Lions D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
-- Indianapolis Colts Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Jacksonville Jaguars Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Dillon Bell anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Will Howard rush_yds 18.5: no stats match (rookie with no games, or name mismatch)
+- Dallas Cowboys Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- New England Patriots Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Cleveland Browns Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- New York Jets Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Jacksonville Jaguars D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- New York Jets D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Tampa Bay Buccaneers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- New Orleans Saints D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Los Angeles Chargers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Zonovan Knight anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Baltimore Ravens Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Adam Randall anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Will Howard pass_yds 173.5: no stats match (rookie with no games, or name mismatch)
+- Greg Desrosiers Jr. anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Pittsburgh Steelers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Tennessee Titans D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Kansas City Chiefs D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Justin Joly anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Nick Vannett anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Pittsburgh Steelers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Carolina Panthers Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Tampa Bay Buccaneers D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Kansas City Chiefs Defense anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Dallas Cowboys D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
+- Atlanta Falcons D/ST anytime_td 0.5: no stats match (rookie with no games, or name mismatch)
